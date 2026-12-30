@@ -2,9 +2,9 @@
 
 This repository contains the data, code, and figures for the paper:
 
-> Saravanan, S. (2026). *A multi-method data analysis framework for quantifying structural inequality in 120 years of Olympic competition* [Manuscript submitted for publication]. North Creek High School, Bothell, WA.
+> Saravanan, S. (2026). *Fixed-margin Markov chain Monte Carlo null models and entry-based decomposition of Olympic medal concentration, 1896–2024* [Unpublished manuscript]. North Creek High School, Bothell, WA.
 
-Every figure, table, and number reported in the paper is produced by a single notebook in this repository, working directly from the raw public data. Nothing in the paper was calculated by hand or copied from another source.
+The code is in three parts: the notebook at the root (medal inequality and body types), `athlete_and_medal_models.py` (Table 1, the all-events column of Table 2 and the team-size models), and `olympic-null/` (entries, null models and medal totals for 1996 to 2024). `ml_and_instrument/` holds the analyses of Appendix C. `individual_events.py` gives the individual-events column of Table 2.
 
 ## About the study
 
@@ -22,8 +22,8 @@ The analysis has five parts:
 
 - The five athlete archetypes overlap substantially (mean silhouette coefficient 0.28), but their average heights and weights have drifted slightly further apart since 1960.
 - Among medal-winning nations, the Gini coefficient of the 2016 medal distribution was 0.692, and it has stayed between 0.65 and 0.73 at every Summer Games since 1960.
-- National GDP alone explains about 74% of the cross-national variation in 2016 medal counts.
-- At the same level of GDP, host nations win about 2.5 times as many medals as they otherwise would, and nations of the former Soviet Union, Warsaw Pact, and Yugoslavia win about 5.2 times as many. A nation's previous medal count is the strongest single predictor of its next one.
+- National GDP alone explains about 75% of the cross-national variation in 2016 medal counts.
+- At the same level of GDP, host nations win about 2.5 times as many medals as they otherwise would, and nations of the former Soviet Union, Warsaw Pact, and Yugoslavia win about 4.9 times as many. A nation's previous medal count is the strongest single predictor of its next one.
 - Small economies such as Jamaica and Cuba convert national income into medals at far higher rates than the largest economies.
 - Participation has broadened across continents, and gender balance has moved toward parity in most sports, while medal concentration has not declined.
 
@@ -33,23 +33,16 @@ The analysis has five parts:
 |---|---|
 | `olympic_inequality_analysis.ipynb` | The complete analysis, saved with all outputs so it can be read without running anything. |
 | `olympic_inequality_analysis.py` | The same analysis as a plain Python script, in jupytext percent format. |
-| `paper_numbers.json` | Every number reported in the paper, written automatically by the notebook. Each value can be checked against the text. |
-| `figures/` | Figures 1 to 14 of the paper (`sarav1.png` to `sarav14.png`, 600 dpi) and the plot used to choose the number of clusters (`supp_cluster_selection.png`). |
+| `paper_numbers.json` | Numbers written automatically by the notebook, for an earlier version of the paper. |
+| `figures/` | Figures 1 to 14 of an earlier version of the paper (`sarav1.png` to `sarav14.png`, 600 dpi) and the plot used to choose the number of clusters (`supp_cluster_selection.png`). |
 | `data/` | The raw input data, described below. |
 | `requirements.txt` | The Python packages required to run the analysis. |
+| `athlete_and_medal_models.py` | Table 1 and the all-events column of Table 2, with official medal counts: `python athlete_and_medal_models.py` (needs `noc_codes.py`). It replaces the models in Section 7 of the notebook. |
+| `individual_events.py` | The individual-events column of Table 2. |
+| `dependence_and_small_counts.py` | Persistence under other correlations between Games, and the small-number test of unexplained medals. |
+| `figure3.py` | Figure 3 of the paper. |
+| `ml_and_instrument/` | Appendix C: machine learning comparison and the attempted instrument. Run with `OLYMPIC_DATA=../data`. |
 | `olympic-null/` | The specialization and medal-totals analysis of the merged paper (Summer Games 1996 to 2024): fixed-margin MCMC null models, robustness checks, panel and mediation models, and the submission figures. It has its own README, `REPRODUCE.md` and `make paper` target. |
-
-The notebook follows the order of the paper. The table below shows where each result in the paper is produced.
-
-| Paper section | Figures and tables |
-|---|---|
-| Athlete archetypes | Figures 1 to 3, Table 1 |
-| Sport composition and globalization of participation | Figures 4 and 5 |
-| Medal inequality | Figures 6 and 7 |
-| GDP as a predictor of medal success | Figure 8 |
-| Resource-adjusted efficiency | Figures 9 to 12, Table 2 |
-| Multivariate model of medal counts | Figure 13, Table 3 |
-| Gender participation | Figure 14 |
 
 ## Reproducing the results
 
@@ -87,7 +80,7 @@ Following the journal figure guidelines the paper was prepared for, figure text 
 
 If you use this code or build on this analysis, please cite the paper:
 
-> Saravanan, S. (2026). *A multi-method data analysis framework for quantifying structural inequality in 120 years of Olympic competition* [Manuscript submitted for publication]. North Creek High School, Bothell, WA.
+> Saravanan, S. (2026). *Fixed-margin Markov chain Monte Carlo null models and entry-based decomposition of Olympic medal concentration, 1896–2024* [Unpublished manuscript]. North Creek High School, Bothell, WA.
 
 ## Contact
 
