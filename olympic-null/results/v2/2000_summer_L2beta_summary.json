@@ -1,0 +1,47 @@
+{
+  "year": 2000,
+  "beta": 1.8059,
+  "beta_se": 0.0895,
+  "lr_vs_beta1": 93.65,
+  "max_rhat": 1.00005,
+  "min_ess": 85906.2,
+  "discoveries_deviance_q<0.05": [
+    "AUS",
+    "CHN",
+    "GBR",
+    "GER",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "AUS",
+    "CHN",
+    "RUS",
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "AUS",
+      "sport": "Swimming",
+      "obs": 18,
+      "null_mean": 7.02
+    },
+    {
+      "noc": "CHN",
+      "sport": "Table Tennis",
+      "obs": 8,
+      "null_mean": 1.8
+    },
+    {
+      "noc": "RUS",
+      "sport": "Artistic Gymnastics",
+      "obs": 15,
+      "null_mean": 5.03
+    },
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 33,
+      "null_mean": 11.01
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "year": 2016,
+  "layer": "L2cap",
+  "steps_per_chain": 200000000,
+  "chains": 4,
+  "cells_at_cap_observed": 39,
+  "cells_entered": 1546,
+  "accept_rate": 0.1668,
+  "max_rhat": 1.00009,
+  "min_ess": 97033.0,
+  "discoveries_deviance_q<0.05": [
+    "CHN",
+    "GER",
+    "JPN",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "CHN",
+    "GBR",
+    "JPN",
+    "KOR",
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "CHN",
+      "sport": "Diving",
+      "obs": 10,
+      "null_mean": 2.9685,
+      "q_within_selected": 0.0357
+    },
+    {
+      "noc": "CHN",
+      "sport": "Table Tennis",
+      "obs": 6,
+      "null_mean": 0.9996,
+      "q_within_selected": 0.0357
+    },
+    {
+      "noc": "JPN",
+      "sport": "Judo",
+      "obs": 12,
+      "null_mean": 3.8459,
+      "q_within_selected": 0.0465
+    },
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 33,
+      "null_mean": 14.1691,
+      "q_within_selected": 0.0023
+    }
+  ],
+  "seconds": 284.1
+}

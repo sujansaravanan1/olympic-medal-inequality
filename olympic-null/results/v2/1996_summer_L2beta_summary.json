@@ -1,0 +1,40 @@
+{
+  "year": 1996,
+  "beta": 2.0889,
+  "beta_se": 0.1093,
+  "lr_vs_beta1": 123.93,
+  "max_rhat": 1.00007,
+  "min_ess": 74891.9,
+  "discoveries_deviance_q<0.05": [
+    "ESP",
+    "FRA",
+    "JPN",
+    "KOR",
+    "PRK"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "CHN",
+    "IRL",
+    "JPN"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "CHN",
+      "sport": "Table Tennis",
+      "obs": 8,
+      "null_mean": 1.49
+    },
+    {
+      "noc": "IRL",
+      "sport": "Swimming",
+      "obs": 4,
+      "null_mean": 0.41
+    },
+    {
+      "noc": "JPN",
+      "sport": "Judo",
+      "obs": 8,
+      "null_mean": 1.76
+    }
+  ]
+}

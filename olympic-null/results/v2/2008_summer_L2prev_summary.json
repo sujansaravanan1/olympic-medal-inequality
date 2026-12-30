@@ -1,0 +1,51 @@
+{
+  "year": 2008,
+  "prev_year": 2004,
+  "cells_entered": 1460,
+  "cells_without_prev_entries": 258,
+  "medals_in_cells_without_prev_entries": 23,
+  "share_medals_in_new_cells": 0.024,
+  "medal_cells_without_prev_entries": 18,
+  "max_rhat": 1.0001,
+  "min_ess": 87461.7,
+  "discoveries_deviance_q<0.05": [
+    "AUS",
+    "CHN",
+    "GBR",
+    "IRL",
+    "USA",
+    "UZB"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "AUS",
+    "CHN",
+    "IRL",
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "AUS",
+      "sport": "Swimming",
+      "obs": 20,
+      "null_mean": 6.44
+    },
+    {
+      "noc": "CHN",
+      "sport": "Table Tennis",
+      "obs": 8,
+      "null_mean": 1.94
+    },
+    {
+      "noc": "IRL",
+      "sport": "Boxing",
+      "obs": 3,
+      "null_mean": 0.14
+    },
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 31,
+      "null_mean": 11.97
+    }
+  ]
+}

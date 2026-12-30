@@ -1,0 +1,91 @@
+{
+  "year": 1996,
+  "layer": "EV",
+  "steps_per_chain": 200000000,
+  "chains": 4,
+  "events": 271,
+  "country_event_cells_entered": 5803,
+  "accept_rate": 0.0971,
+  "max_rhat": 1.00028,
+  "min_ess": 22563.6,
+  "discoveries_deviance_q<0.05": [
+    "AUS",
+    "CHN",
+    "ESP",
+    "FRA",
+    "JPN",
+    "KAZ",
+    "KOR",
+    "ROU",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "CHN",
+    "GRE",
+    "IRL",
+    "JPN",
+    "KOR",
+    "NZL",
+    "ROU",
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "CHN",
+      "sport": "Table Tennis",
+      "obs": 8,
+      "null_mean": 1.3473,
+      "q_within_selected": 0.0006
+    },
+    {
+      "noc": "GRE",
+      "sport": "Weightlifting",
+      "obs": 5,
+      "null_mean": 0.9821,
+      "q_within_selected": 0.022
+    },
+    {
+      "noc": "IRL",
+      "sport": "Swimming",
+      "obs": 4,
+      "null_mean": 0.4949,
+      "q_within_selected": 0.0086
+    },
+    {
+      "noc": "JPN",
+      "sport": "Judo",
+      "obs": 8,
+      "null_mean": 1.3841,
+      "q_within_selected": 0.0007
+    },
+    {
+      "noc": "KOR",
+      "sport": "Judo",
+      "obs": 8,
+      "null_mean": 2.2001,
+      "q_within_selected": 0.0087
+    },
+    {
+      "noc": "NZL",
+      "sport": "Equestrian Eventing",
+      "obs": 3,
+      "null_mean": 0.2742,
+      "q_within_selected": 0.0211
+    },
+    {
+      "noc": "ROU",
+      "sport": "Artistic Gymnastics",
+      "obs": 10,
+      "null_mean": 2.809,
+      "q_within_selected": 0.0022
+    },
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 26,
+      "null_mean": 11.8396,
+      "q_within_selected": 0.0009
+    }
+  ],
+  "seconds": 277.0
+}

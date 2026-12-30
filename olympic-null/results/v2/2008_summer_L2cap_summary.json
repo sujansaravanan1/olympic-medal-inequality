@@ -1,0 +1,78 @@
+{
+  "year": 2008,
+  "layer": "L2cap",
+  "steps_per_chain": 200000000,
+  "chains": 4,
+  "cells_at_cap_observed": 36,
+  "cells_entered": 1460,
+  "accept_rate": 0.1636,
+  "max_rhat": 1.00006,
+  "min_ess": 89027.5,
+  "discoveries_deviance_q<0.05": [
+    "AUS",
+    "CHN",
+    "GBR",
+    "KEN",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "AUS",
+    "CHN",
+    "GBR",
+    "KEN",
+    "SUI",
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "AUS",
+      "sport": "Swimming",
+      "obs": 20,
+      "null_mean": 5.8582,
+      "q_within_selected": 0.0023
+    },
+    {
+      "noc": "CHN",
+      "sport": "Artistic Gymnastics",
+      "obs": 14,
+      "null_mean": 5.0807,
+      "q_within_selected": 0.0359
+    },
+    {
+      "noc": "CHN",
+      "sport": "Diving",
+      "obs": 11,
+      "null_mean": 3.664,
+      "q_within_selected": 0.0438
+    },
+    {
+      "noc": "CHN",
+      "sport": "Table Tennis",
+      "obs": 8,
+      "null_mean": 1.4222,
+      "q_within_selected": 0.0025
+    },
+    {
+      "noc": "GBR",
+      "sport": "Cycling Track",
+      "obs": 12,
+      "null_mean": 4.0574,
+      "q_within_selected": 0.0326
+    },
+    {
+      "noc": "KEN",
+      "sport": "Athletics",
+      "obs": 16,
+      "null_mean": 10.5375,
+      "q_within_selected": 0.01
+    },
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 31,
+      "null_mean": 11.7093,
+      "q_within_selected": 0.0024
+    }
+  ],
+  "seconds": 324.9
+}

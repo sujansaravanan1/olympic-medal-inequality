@@ -1,0 +1,73 @@
+{
+  "year": 2000,
+  "layer": "L2cap",
+  "steps_per_chain": 200000000,
+  "chains": 4,
+  "cells_at_cap_observed": 48,
+  "cells_entered": 1286,
+  "accept_rate": 0.1694,
+  "max_rhat": 1.00006,
+  "min_ess": 92813.0,
+  "discoveries_deviance_q<0.05": [
+    "AUS",
+    "CHN",
+    "GER",
+    "JPN",
+    "KOR",
+    "RUS",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "AUS",
+    "CHN",
+    "JPN",
+    "KOR",
+    "RUS",
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "AUS",
+      "sport": "Swimming",
+      "obs": 18,
+      "null_mean": 5.7483,
+      "q_within_selected": 0.0039
+    },
+    {
+      "noc": "CHN",
+      "sport": "Diving",
+      "obs": 10,
+      "null_mean": 3.0041,
+      "q_within_selected": 0.021
+    },
+    {
+      "noc": "CHN",
+      "sport": "Table Tennis",
+      "obs": 8,
+      "null_mean": 1.495,
+      "q_within_selected": 0.0043
+    },
+    {
+      "noc": "JPN",
+      "sport": "Judo",
+      "obs": 8,
+      "null_mean": 1.6866,
+      "q_within_selected": 0.0208
+    },
+    {
+      "noc": "RUS",
+      "sport": "Artistic Gymnastics",
+      "obs": 15,
+      "null_mean": 5.0858,
+      "q_within_selected": 0.0096
+    },
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 33,
+      "null_mean": 9.5292,
+      "q_within_selected": 0.0018
+    }
+  ],
+  "seconds": 240.6
+}

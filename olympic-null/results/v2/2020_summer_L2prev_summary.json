@@ -1,0 +1,50 @@
+{
+  "year": 2020,
+  "prev_year": 2016,
+  "cells_entered": 1695,
+  "cells_without_prev_entries": 330,
+  "medals_in_cells_without_prev_entries": 81,
+  "share_medals_in_new_cells": 0.075,
+  "medal_cells_without_prev_entries": 58,
+  "max_rhat": 1.00007,
+  "min_ess": 81442.7,
+  "discoveries_deviance_q<0.05": [
+    "AUS",
+    "CHN",
+    "JPN",
+    "ROC",
+    "SUI",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "AUS",
+    "CHN",
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "AUS",
+      "sport": "Swimming",
+      "obs": 20,
+      "null_mean": 6.56
+    },
+    {
+      "noc": "CHN",
+      "sport": "Diving",
+      "obs": 12,
+      "null_mean": 3.57
+    },
+    {
+      "noc": "CHN",
+      "sport": "Table Tennis",
+      "obs": 7,
+      "null_mean": 1.28
+    },
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 30,
+      "null_mean": 11.92
+    }
+  ]
+}

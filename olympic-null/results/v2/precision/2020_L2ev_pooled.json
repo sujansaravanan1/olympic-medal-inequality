@@ -1,0 +1,137 @@
+{
+  "per_replicate": [
+    {
+      "rep": "0",
+      "JPN Judo": {
+        "p_hi": 8.74997265633545e-05,
+        "q_within": 0.0557373258208568
+      },
+      "CHN Table Tennis": {
+        "p_hi": 0.0004499985937543,
+        "q_within": 0.1228496160949497
+      },
+      "CHN Diving": {
+        "p_hi": 0.0001906244042987,
+        "q_within": 0.1040809247471101
+      },
+      "JPN": {
+        "q_dev": 0.0023020761393453,
+        "q_maxsurp": 0.0205832690106176
+      },
+      "CHN": {
+        "q_dev": 0.0023020761393453,
+        "q_maxsurp": 0.1005871856650447
+      }
+    },
+    {
+      "rep": "1",
+      "JPN Judo": {
+        "p_hi": 6.874978515692139e-05,
+        "q_within": 0.0437936131449589
+      },
+      "CHN Table Tennis": {
+        "p_hi": 0.0004593735644576,
+        "q_within": 0.1254089830969278
+      },
+      "CHN Diving": {
+        "p_hi": 0.0001906244042987,
+        "q_within": 0.1040809247471101
+      },
+      "JPN": {
+        "q_dev": 0.0020312436523635,
+        "q_maxsurp": 0.0187551497234904
+      },
+      "CHN": {
+        "q_dev": 0.0020312436523635,
+        "q_maxsurp": 0.0948997034384267
+      }
+    },
+    {
+      "rep": "2",
+      "JPN Judo": {
+        "p_hi": 4.999984375048828e-05,
+        "q_within": 0.031849900469061
+      },
+      "CHN Table Tennis": {
+        "p_hi": 0.000478123505864,
+        "q_within": 0.130527717100884
+      },
+      "CHN Diving": {
+        "p_hi": 0.0001937493945331,
+        "q_within": 0.1057871694150955
+      },
+      "JPN": {
+        "q_dev": 0.0025390545654544,
+        "q_maxsurp": 0.0184166091147631
+      },
+      "CHN": {
+        "q_dev": 0.0025390545654544,
+        "q_maxsurp": 0.101596036679052
+      }
+    }
+  ],
+  "pooled": {
+    "replicates": 3,
+    "draws_total": 960000,
+    "selected_nocs": [
+      "AUS",
+      "CHN",
+      "JPN",
+      "SUI",
+      "USA"
+    ],
+    "cells_q<0.05": [
+      {
+        "noc": "AUS",
+        "sport": "Swimming",
+        "obs": 20,
+        "p_hi": 1e-06,
+        "q_within_selected": 0.000582
+      },
+      {
+        "noc": "JPN",
+        "sport": "Judo",
+        "obs": 12,
+        "p_hi": 6.7e-05,
+        "q_within_selected": 0.042467
+      },
+      {
+        "noc": "USA",
+        "sport": "Swimming",
+        "obs": 30,
+        "p_hi": 1e-06,
+        "q_within_selected": 0.000636
+      }
+    ],
+    "JPN Judo": {
+      "p_hi_pooled": 6.666659722229456e-05,
+      "p_hi_between_rep_sd": 1.8749941406433107e-05,
+      "q_within_pooled": 0.04246662243060163,
+      "q_within_by_rep": [
+        0.0557,
+        0.0438,
+        0.0318
+      ]
+    },
+    "CHN Table Tennis": {
+      "p_hi_pooled": 0.00046041618706642193,
+      "p_hi_between_rep_sd": 1.4320504295179422e-05,
+      "q_within_pooled": 0.12569361906913318,
+      "q_within_by_rep": [
+        0.1228,
+        0.1254,
+        0.1305
+      ]
+    },
+    "CHN Diving": {
+      "p_hi_pooled": 0.00018958313585086176,
+      "p_hi_between_rep_sd": 1.8042139530457787e-06,
+      "q_within_pooled": 0.1035123921745705,
+      "q_within_by_rep": [
+        0.1041,
+        0.1041,
+        0.1058
+      ]
+    }
+  }
+}

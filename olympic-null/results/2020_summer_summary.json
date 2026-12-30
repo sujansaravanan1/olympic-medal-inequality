@@ -1,0 +1,328 @@
+{
+  "year": 2020,
+  "season": "Summer",
+  "nocs": 206,
+  "sports": 49,
+  "medals": 1053,
+  "entry_units": 9064,
+  "structural_zero_share": 0.788,
+  "glm_dispersion": 1.479,
+  "layers": {
+    "L1_access": {
+      "accept_rate": 0.2405,
+      "feasible_proposal_rate": 0.3806,
+      "nocs_tested": 64,
+      "max_rhat": 1.00094,
+      "min_ess": 5921.8,
+      "total_rhat": 1.00031,
+      "burnin_rhat_curve": [
+        [
+          0.0,
+          1.0019
+        ],
+        [
+          0.0005,
+          1.0019
+        ],
+        [
+          0.001,
+          1.0019
+        ],
+        [
+          0.002,
+          1.002
+        ],
+        [
+          0.005,
+          1.002
+        ],
+        [
+          0.01,
+          1.002
+        ],
+        [
+          0.02,
+          1.0017
+        ],
+        [
+          0.05,
+          1.0023
+        ],
+        [
+          0.1,
+          1.0014
+        ],
+        [
+          0.2,
+          1.0004
+        ],
+        [
+          0.5,
+          1.0019
+        ]
+      ],
+      "discoveries_deviance_q<0.05": [
+        "ARG",
+        "AUS",
+        "CHN",
+        "CRO",
+        "FRA",
+        "GBR",
+        "GEO",
+        "GER",
+        "HUN",
+        "INA",
+        "JAM",
+        "JPN",
+        "KEN",
+        "KOR",
+        "NED",
+        "NZL",
+        "PHI",
+        "POL",
+        "ROC",
+        "ROU",
+        "SLO",
+        "SRB",
+        "SUI",
+        "SWE",
+        "TUR",
+        "USA"
+      ],
+      "discoveries_maxsurp_q<0.05": [
+        "AUS",
+        "CHN",
+        "COL",
+        "FRA",
+        "HUN",
+        "JAM",
+        "JPN",
+        "KEN",
+        "KOR",
+        "NED",
+        "POL",
+        "ROU",
+        "SUI",
+        "USA"
+      ],
+      "cells_hierarchical_q<0.05": [
+        {
+          "noc": "AUS",
+          "sport": "Swimming",
+          "obs": 22,
+          "null_mean": 3.9
+        },
+        {
+          "noc": "CHN",
+          "sport": "Badminton",
+          "obs": 6,
+          "null_mean": 1.27
+        },
+        {
+          "noc": "CHN",
+          "sport": "Diving",
+          "obs": 12,
+          "null_mean": 2.36
+        },
+        {
+          "noc": "CHN",
+          "sport": "Shooting",
+          "obs": 10,
+          "null_mean": 3.05
+        },
+        {
+          "noc": "FRA",
+          "sport": "Judo",
+          "obs": 9,
+          "null_mean": 1.67
+        },
+        {
+          "noc": "HUN",
+          "sport": "Canoe Sprint",
+          "obs": 6,
+          "null_mean": 0.84
+        },
+        {
+          "noc": "JAM",
+          "sport": "Athletics",
+          "obs": 10,
+          "null_mean": 3.03
+        },
+        {
+          "noc": "JPN",
+          "sport": "Judo",
+          "obs": 12,
+          "null_mean": 2.63
+        },
+        {
+          "noc": "KEN",
+          "sport": "Athletics",
+          "obs": 10,
+          "null_mean": 3.72
+        },
+        {
+          "noc": "KOR",
+          "sport": "Archery",
+          "obs": 4,
+          "null_mean": 0.34
+        },
+        {
+          "noc": "POL",
+          "sport": "Athletics",
+          "obs": 10,
+          "null_mean": 1.88
+        },
+        {
+          "noc": "ROU",
+          "sport": "Rowing",
+          "obs": 3,
+          "null_mean": 0.23
+        },
+        {
+          "noc": "SUI",
+          "sport": "Cycling Mountain Bike",
+          "obs": 4,
+          "null_mean": 0.11
+        },
+        {
+          "noc": "USA",
+          "sport": "Athletics",
+          "obs": 28,
+          "null_mean": 11.34
+        },
+        {
+          "noc": "USA",
+          "sport": "Swimming",
+          "obs": 33,
+          "null_mean": 8.24
+        }
+      ],
+      "settings": {
+        "n_chains": 4,
+        "burn": 2000000,
+        "steps": 20000000,
+        "thin": 1000,
+        "scramble": 5000000,
+        "seed": 2026,
+        "ks": [
+          2,
+          3,
+          4
+        ],
+        "kprobs": [
+          0.6,
+          0.25,
+          0.15
+        ],
+        "target": "hypergeometric"
+      }
+    },
+    "L2_delegation": {
+      "accept_rate": 0.1927,
+      "feasible_proposal_rate": 0.3715,
+      "nocs_tested": 64,
+      "max_rhat": 1.00077,
+      "min_ess": 5139.4,
+      "total_rhat": 1.0006,
+      "burnin_rhat_curve": [
+        [
+          0.0,
+          1.0029
+        ],
+        [
+          0.0005,
+          1.0029
+        ],
+        [
+          0.001,
+          1.0028
+        ],
+        [
+          0.002,
+          1.0028
+        ],
+        [
+          0.005,
+          1.0023
+        ],
+        [
+          0.01,
+          1.0021
+        ],
+        [
+          0.02,
+          1.002
+        ],
+        [
+          0.05,
+          1.0018
+        ],
+        [
+          0.1,
+          1.001
+        ],
+        [
+          0.2,
+          1.001
+        ],
+        [
+          0.5,
+          1.003
+        ]
+      ],
+      "discoveries_deviance_q<0.05": [
+        "AUS",
+        "CHN",
+        "JPN",
+        "SUI",
+        "USA"
+      ],
+      "discoveries_maxsurp_q<0.05": [
+        "AUS",
+        "CHN",
+        "JPN",
+        "USA"
+      ],
+      "cells_hierarchical_q<0.05": [
+        {
+          "noc": "AUS",
+          "sport": "Swimming",
+          "obs": 22,
+          "null_mean": 7.73
+        },
+        {
+          "noc": "JPN",
+          "sport": "Judo",
+          "obs": 12,
+          "null_mean": 3.46
+        },
+        {
+          "noc": "USA",
+          "sport": "Swimming",
+          "obs": 33,
+          "null_mean": 13.75
+        }
+      ],
+      "settings": {
+        "n_chains": 4,
+        "burn": 2000000,
+        "steps": 20000000,
+        "thin": 1000,
+        "scramble": 5000000,
+        "seed": 2026,
+        "ks": [
+          2,
+          3,
+          4
+        ],
+        "kprobs": [
+          0.6,
+          0.25,
+          0.15
+        ],
+        "target": "hypergeometric"
+      }
+    }
+  },
+  "seconds": 54.6
+}

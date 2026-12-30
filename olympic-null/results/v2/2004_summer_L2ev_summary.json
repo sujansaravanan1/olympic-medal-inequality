@@ -1,0 +1,24 @@
+{
+  "year": 2004,
+  "zero_weight_cells": 0,
+  "max_rhat": 1.00012,
+  "min_ess": 89141.4,
+  "discoveries_deviance_q<0.05": [
+    "AUS",
+    "CHN",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "CHI",
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 28,
+      "null_mean": 11.1561,
+      "q_within_selected": 0.0064
+    }
+  ]
+}

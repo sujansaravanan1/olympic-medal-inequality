@@ -1,0 +1,25 @@
+{
+  "year": 2020,
+  "beta": 1.7593,
+  "beta_se": 0.0761,
+  "lr_vs_beta1": 118.87,
+  "max_rhat": 1.00011,
+  "min_ess": 52302.8,
+  "discoveries_deviance_q<0.05": [
+    "CHN",
+    "JPN",
+    "SUI",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 30,
+      "null_mean": 14.14
+    }
+  ]
+}

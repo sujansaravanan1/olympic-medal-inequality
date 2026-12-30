@@ -1,0 +1,54 @@
+{
+  "year": 2012,
+  "layer": "EV",
+  "steps_per_chain": 200000000,
+  "chains": 4,
+  "events": 302,
+  "country_event_cells_entered": 6120,
+  "accept_rate": 0.0714,
+  "max_rhat": 1.00041,
+  "min_ess": 11934.2,
+  "discoveries_deviance_q<0.05": [
+    "BLR",
+    "CHN",
+    "GBR",
+    "GER",
+    "RUS",
+    "UKR",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "CHN",
+      "sport": "Diving",
+      "obs": 10,
+      "null_mean": 4.5021,
+      "q_within_selected": 0.0388
+    },
+    {
+      "noc": "CHN",
+      "sport": "Table Tennis",
+      "obs": 6,
+      "null_mean": 1.5079,
+      "q_within_selected": 0.0115
+    },
+    {
+      "noc": "GBR",
+      "sport": "Cycling Track",
+      "obs": 9,
+      "null_mean": 3.0846,
+      "q_within_selected": 0.0331
+    },
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 30,
+      "null_mean": 12.4366,
+      "q_within_selected": 0.0019
+    }
+  ],
+  "seconds": 240.8
+}

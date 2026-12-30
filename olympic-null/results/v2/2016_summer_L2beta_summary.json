@@ -1,0 +1,20 @@
+{
+  "year": 2016,
+  "beta": 1.8795,
+  "beta_se": 0.0844,
+  "lr_vs_beta1": 135.08,
+  "max_rhat": 1.00005,
+  "min_ess": 64492.6,
+  "discoveries_deviance_q<0.05": [],
+  "discoveries_maxsurp_q<0.05": [
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 33,
+      "null_mean": 16.14
+    }
+  ]
+}

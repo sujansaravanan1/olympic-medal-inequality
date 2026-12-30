@@ -1,0 +1,90 @@
+{
+  "year": 2020,
+  "layer": "EV",
+  "steps_per_chain": 200000000,
+  "chains": 4,
+  "events": 339,
+  "country_event_cells_entered": 6364,
+  "accept_rate": 0.0579,
+  "max_rhat": 1.00049,
+  "min_ess": 8712.9,
+  "discoveries_deviance_q<0.05": [
+    "AUS",
+    "CHN",
+    "FRA",
+    "GER",
+    "JPN",
+    "KEN",
+    "ROC",
+    "SUI",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "AUS",
+    "CHN",
+    "GER",
+    "JPN",
+    "POL",
+    "SUI",
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "AUS",
+      "sport": "Swimming",
+      "obs": 20,
+      "null_mean": 6.5025,
+      "q_within_selected": 0.0017
+    },
+    {
+      "noc": "CHN",
+      "sport": "Diving",
+      "obs": 12,
+      "null_mean": 4.1127,
+      "q_within_selected": 0.0009
+    },
+    {
+      "noc": "CHN",
+      "sport": "Table Tennis",
+      "obs": 7,
+      "null_mean": 1.6982,
+      "q_within_selected": 0.0009
+    },
+    {
+      "noc": "GER",
+      "sport": "Canoe Slalom",
+      "obs": 4,
+      "null_mean": 0.4825,
+      "q_within_selected": 0.0396
+    },
+    {
+      "noc": "JPN",
+      "sport": "Judo",
+      "obs": 12,
+      "null_mean": 3.411,
+      "q_within_selected": 0.004
+    },
+    {
+      "noc": "POL",
+      "sport": "Athletics",
+      "obs": 9,
+      "null_mean": 2.647,
+      "q_within_selected": 0.0262
+    },
+    {
+      "noc": "SUI",
+      "sport": "Cycling Mountain Bike",
+      "obs": 4,
+      "null_mean": 0.4741,
+      "q_within_selected": 0.023
+    },
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 30,
+      "null_mean": 12.3167,
+      "q_within_selected": 0.0019
+    }
+  ],
+  "seconds": 281.9
+}

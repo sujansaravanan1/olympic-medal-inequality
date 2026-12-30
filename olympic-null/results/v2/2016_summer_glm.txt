@@ -1,0 +1,19 @@
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:                    obs   No. Observations:                  201
+Model:                            GLM   Df Residuals:                      197
+Model Family:                 Poisson   Df Model:                            3
+Link Function:                    Log   Scale:                          1.8062
+Method:                          IRLS   Log-Likelihood:                -170.31
+Date:                Sun, 06 Dec 2026   Deviance:                       322.95
+Time:                        10:15:42   Pearson chi2:                     356.
+No. Iterations:                     8   Pseudo R-squ. (CS):             0.3629
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -0.6320      0.093     -6.778      0.000      -0.815      -0.449
+log_pop        0.2129      0.027      7.880      0.000       0.160       0.266
+log_gdp_pc     0.1913      0.041      4.681      0.000       0.111       0.271
+host          -0.8441      0.315     -2.682      0.007      -1.461      -0.227
+==============================================================================

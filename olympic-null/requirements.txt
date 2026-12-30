@@ -1,0 +1,11 @@
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+numba>=0.60
+statsmodels>=0.14
+matplotlib>=3.8
+nbformat>=5.9
+nbclient>=0.10
+ipykernel>=6.29
+pytest>=8.0
+arviz>=0.18   # only used by tests/test_diagnostics.py as a cross-check

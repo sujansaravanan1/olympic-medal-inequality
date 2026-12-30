@@ -1,0 +1,17 @@
+spec,exposure,effect,rate_ratio,ci_low,ci_high
+Main,GDP per capita (tenfold),"Total (NB1, no mediator)",5.050451966021742,3.8575328281749734,7.16205619745705
+Main,GDP per capita (tenfold),Total (indirect × direct),5.663730172117699,4.082054188577465,7.996915896573603
+Main,GDP per capita (tenfold),Indirect (through entry units),7.677414399383517,5.723939176484801,10.565010909200593
+Main,GDP per capita (tenfold),Direct,0.7377132296743665,0.5589087142894029,0.9813898281473586
+Main,Population (tenfold),"Total (NB1, no mediator)",5.567346879909024,4.380937451615401,7.265001597564088
+Main,Population (tenfold),Total (indirect × direct),4.853804276856007,3.973120795722218,5.944397354786545
+Main,Population (tenfold),Indirect (through entry units),5.082216488848174,4.175488470966143,6.401080070198498
+Main,Population (tenfold),Direct,0.955056575709955,0.7626073888367645,1.173855052909564
+Previous-Games medals controlled,GDP per capita (tenfold),"Total (NB1, no mediator)",1.3657223074281042,1.1847905639755483,1.6547336847613237
+Previous-Games medals controlled,GDP per capita (tenfold),Total (indirect × direct),1.4881189948882991,1.221377409313212,1.8635246389084514
+Previous-Games medals controlled,GDP per capita (tenfold),Indirect (through entry units),1.8104989510571665,1.5604735786931123,2.229083288943105
+Previous-Games medals controlled,GDP per capita (tenfold),Direct,0.8219386120159712,0.6594840416812792,0.9990569045072247
+Previous-Games medals controlled,Population (tenfold),"Total (NB1, no mediator)",1.3779257128889117,1.2105681298066813,1.6170578341292279
+Previous-Games medals controlled,Population (tenfold),Total (indirect × direct),1.4950349604331807,1.3191213661876642,1.7389807502225403
+Previous-Games medals controlled,Population (tenfold),Indirect (through entry units),1.599866130335972,1.4402184477528568,1.8453081725237912
+Previous-Games medals controlled,Population (tenfold),Direct,0.934475036432719,0.8017139620101009,1.067850412612676

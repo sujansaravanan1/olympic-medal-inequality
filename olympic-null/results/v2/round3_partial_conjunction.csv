@@ -1,0 +1,211 @@
+layer,unit,method,u,n_tested,significant
+L1,countries (max-surprisal),fisher,2,73,USA ; AUS ; CHN ; JPN ; KOR ; HUN ; KEN ; CUB ; ROU ; ITA ; JAM ; INA ; GBR ; FRA ; NZL ; SVK ; IRI ; GER ; NED ; IRL ; TUR ; CAN ; THA ; KGZ ; COL ; AZE ; RUS ; KAZ ; SUI ; UZB ; GEO ; BRA ; CZE ; ETH ; EGY ; TPE
+L1,countries (max-surprisal),fisher,3,64,USA ; AUS ; CHN ; JPN ; KOR ; HUN ; KEN ; CUB ; JAM ; ITA ; ROU ; INA ; FRA ; NZL ; GBR ; IRI ; GER ; SVK ; NED ; IRL ; TUR ; THA ; COL ; CAN ; RUS ; KGZ ; KAZ
+L1,countries (max-surprisal),fisher,4,57,USA ; CHN ; AUS ; JPN ; KOR ; HUN ; KEN ; CUB ; JAM ; ITA ; INA ; NZL ; FRA ; ROU ; IRI ; GER ; GBR ; NED
+L1,countries (max-surprisal),fisher,5,54,USA ; CHN ; AUS ; JPN ; HUN ; KOR ; KEN ; CUB ; JAM ; ITA ; INA ; NZL
+L1,countries (max-surprisal),fisher,6,51,USA ; CHN ; AUS ; JPN ; HUN ; KOR ; KEN ; CUB ; JAM
+L1,countries (max-surprisal),fisher,7,45,USA ; CHN ; AUS ; JPN ; HUN ; KOR
+L1,countries (max-surprisal),fisher,8,32,USA ; CHN ; AUS ; JPN ; HUN
+L1,countries (max-surprisal),bonferroni,2,73,AUS ; CHN ; USA ; JPN ; ROU ; KOR ; KEN ; HUN ; GBR ; AZE ; INA ; ITA ; SUI ; CUB ; SVK ; JAM
+L1,countries (max-surprisal),bonferroni,3,64,AUS ; USA ; JPN ; CHN ; KOR ; KEN ; ROU ; ITA ; CUB ; HUN
+L1,countries (max-surprisal),bonferroni,4,57,AUS ; USA ; JPN ; CHN ; KOR ; KEN ; HUN
+L1,countries (max-surprisal),bonferroni,5,54,USA ; AUS ; CHN ; JPN ; KOR ; HUN
+L1,countries (max-surprisal),bonferroni,6,51,USA ; CHN ; AUS ; JPN ; KOR
+L1,countries (max-surprisal),bonferroni,7,45,USA ; CHN
+L1,countries (max-surprisal),bonferroni,8,32,USA ; CHN ; AUS ; JPN ; HUN
+L1,countries (max-surprisal),brown_rho0.4,2,73,USA ; AUS ; CHN ; JPN ; KOR ; HUN ; KEN ; CUB ; ROU ; ITA ; JAM ; INA ; GBR ; FRA ; NZL ; KGZ ; SVK ; IRI ; IRL ; GER
+L1,countries (max-surprisal),brown_rho0.4,3,64,USA ; AUS ; CHN ; JPN ; KOR ; HUN ; KEN ; CUB ; JAM ; ITA ; ROU ; INA ; FRA ; NZL ; IRI
+L1,countries (max-surprisal),brown_rho0.4,4,57,USA ; CHN ; AUS ; JPN ; KOR ; HUN ; KEN ; CUB ; JAM ; ITA
+L1,countries (max-surprisal),brown_rho0.4,5,54,USA ; CHN ; AUS ; JPN ; HUN ; KOR ; KEN
+L1,countries (max-surprisal),brown_rho0.4,6,51,USA ; CHN ; AUS ; JPN ; HUN ; KOR
+L1,countries (max-surprisal),brown_rho0.4,7,45,USA ; CHN ; AUS ; JPN ; HUN ; KOR
+L1,countries (max-surprisal),brown_rho0.4,8,32,USA ; CHN ; AUS ; JPN ; HUN
+L1,country-sport cells,fisher,2,1721,USA Swimming ; AUS Swimming ; CHN Diving ; JPN Judo ; USA Athletics ; CHN Table Tennis ; KEN Athletics ; KOR Archery ; HUN Canoe Sprint ; JAM Athletics ; ITA Fencing ; CUB Boxing ; CHN Badminton ; SVK Canoe Slalom ; GBR Cycling Track ; IRI Wrestling ; GER Canoe Sprint ; INA Badminton ; CHN Shooting ; KAZ Boxing ; FRA Fencing ; FRA Judo ; GER Equestrian Dressage ; ROU Artistic Gymnastics ; THA Weightlifting ; BRA Beach Volleyball ; AZE Wrestling ; RUS Artistic Gymnastics ; UZB Boxing ; KOR Taekwondo ; KGZ Wrestling ; NZL Rowing ; GBR Sailing ; RUS Wrestling ; ETH Athletics ; CHN Weightlifting ; RSA Swimming ; CHN Artistic Gymnastics
+L1,country-sport cells,fisher,3,1424,USA Swimming ; AUS Swimming ; CHN Diving ; JPN Judo ; USA Athletics ; CHN Table Tennis ; KEN Athletics ; KOR Archery ; HUN Canoe Sprint ; JAM Athletics ; ITA Fencing ; CUB Boxing ; CHN Badminton ; SVK Canoe Slalom ; IRI Wrestling ; GER Canoe Sprint ; KAZ Boxing ; CHN Shooting ; GBR Cycling Track ; INA Badminton ; FRA Fencing ; GER Equestrian Dressage ; FRA Judo ; BRA Beach Volleyball ; THA Weightlifting
+L1,country-sport cells,fisher,4,1206,USA Swimming ; AUS Swimming ; CHN Diving ; JPN Judo ; USA Athletics ; CHN Table Tennis ; KEN Athletics ; KOR Archery ; HUN Canoe Sprint ; JAM Athletics ; ITA Fencing ; CUB Boxing ; CHN Badminton ; GER Canoe Sprint ; IRI Wrestling ; KAZ Boxing ; SVK Canoe Slalom ; CHN Shooting
+L1,country-sport cells,fisher,5,1039,USA Swimming ; AUS Swimming ; CHN Diving ; CHN Table Tennis ; JPN Judo ; USA Athletics ; KOR Archery ; KEN Athletics ; HUN Canoe Sprint ; JAM Athletics ; CUB Boxing ; ITA Fencing ; CHN Badminton
+L1,country-sport cells,fisher,6,884,USA Swimming ; AUS Swimming ; CHN Diving ; CHN Table Tennis ; KOR Archery ; JPN Judo ; USA Athletics ; KEN Athletics ; HUN Canoe Sprint ; JAM Athletics
+L1,country-sport cells,fisher,7,708,USA Swimming ; AUS Swimming ; CHN Diving ; CHN Table Tennis ; KOR Archery ; JPN Judo ; KEN Athletics ; USA Athletics ; HUN Canoe Sprint ; JAM Athletics
+L1,country-sport cells,fisher,8,459,USA Swimming ; AUS Swimming
+L1,country-sport cells,bonferroni,2,1721,AUS Swimming ; CHN Diving ; CHN Table Tennis ; USA Swimming ; USA Athletics ; ROU Artistic Gymnastics ; KEN Athletics ; JPN Judo ; KOR Archery ; AZE Wrestling ; HUN Canoe Sprint ; GBR Cycling Track ; JAM Athletics ; ITA Fencing
+L1,country-sport cells,bonferroni,3,1424,AUS Swimming ; CHN Diving ; CHN Table Tennis ; JPN Judo ; USA Athletics ; USA Swimming ; KEN Athletics
+L1,country-sport cells,bonferroni,4,1206,AUS Swimming ; JPN Judo ; USA Swimming ; CHN Diving ; USA Athletics ; KEN Athletics
+L1,country-sport cells,bonferroni,5,1039,AUS Swimming ; USA Swimming ; JPN Judo ; USA Athletics ; KEN Athletics ; CHN Diving
+L1,country-sport cells,bonferroni,6,884,USA Swimming ; AUS Swimming
+L1,country-sport cells,bonferroni,7,708,USA Swimming
+L1,country-sport cells,bonferroni,8,459,USA Swimming ; AUS Swimming
+L1,country-sport cells,brown_rho0.4,2,1721,USA Swimming ; AUS Swimming ; CHN Diving ; JPN Judo ; USA Athletics ; CHN Table Tennis ; KEN Athletics ; KOR Archery ; HUN Canoe Sprint ; JAM Athletics ; ITA Fencing ; CUB Boxing ; CHN Badminton ; SVK Canoe Slalom
+L1,country-sport cells,brown_rho0.4,3,1424,USA Swimming ; AUS Swimming ; CHN Diving ; JPN Judo ; USA Athletics ; CHN Table Tennis ; KEN Athletics ; KOR Archery ; HUN Canoe Sprint ; JAM Athletics ; ITA Fencing ; CUB Boxing ; CHN Badminton
+L1,country-sport cells,brown_rho0.4,4,1206,USA Swimming ; AUS Swimming ; CHN Diving ; JPN Judo ; USA Athletics ; CHN Table Tennis ; KEN Athletics ; KOR Archery ; HUN Canoe Sprint ; JAM Athletics ; ITA Fencing
+L1,country-sport cells,brown_rho0.4,5,1039,USA Swimming ; AUS Swimming ; CHN Diving ; CHN Table Tennis ; JPN Judo ; USA Athletics ; KOR Archery ; KEN Athletics ; HUN Canoe Sprint ; JAM Athletics
+L1,country-sport cells,brown_rho0.4,6,884,USA Swimming ; AUS Swimming ; CHN Diving ; CHN Table Tennis ; KOR Archery ; JPN Judo ; USA Athletics ; KEN Athletics ; HUN Canoe Sprint
+L1,country-sport cells,brown_rho0.4,7,708,USA Swimming ; AUS Swimming ; CHN Diving ; CHN Table Tennis ; KOR Archery ; JPN Judo ; KEN Athletics
+L1,country-sport cells,brown_rho0.4,8,459,USA Swimming ; AUS Swimming
+L2,countries (max-surprisal),fisher,2,73,USA ; CHN ; AUS ; JPN ; KOR
+L2,countries (max-surprisal),fisher,3,64,USA ; CHN ; JPN ; KOR ; AUS
+L2,countries (max-surprisal),fisher,4,57,USA ; CHN ; JPN ; KOR
+L2,countries (max-surprisal),fisher,5,54,USA ; CHN ; KOR ; JPN
+L2,countries (max-surprisal),fisher,6,51,USA ; CHN
+L2,countries (max-surprisal),fisher,7,45,USA ; CHN
+L2,countries (max-surprisal),fisher,8,32,
+L2,countries (max-surprisal),bonferroni,2,73,USA ; AUS ; CHN
+L2,countries (max-surprisal),bonferroni,3,64,USA ; AUS ; CHN
+L2,countries (max-surprisal),bonferroni,4,57,USA
+L2,countries (max-surprisal),bonferroni,5,54,USA
+L2,countries (max-surprisal),bonferroni,6,51,USA
+L2,countries (max-surprisal),bonferroni,7,45,USA
+L2,countries (max-surprisal),bonferroni,8,32,
+L2,countries (max-surprisal),brown_rho0.4,2,73,USA ; CHN ; AUS ; JPN ; KOR
+L2,countries (max-surprisal),brown_rho0.4,3,64,USA ; CHN ; JPN ; KOR
+L2,countries (max-surprisal),brown_rho0.4,4,57,USA ; CHN
+L2,countries (max-surprisal),brown_rho0.4,5,54,USA ; CHN
+L2,countries (max-surprisal),brown_rho0.4,6,51,USA ; CHN
+L2,countries (max-surprisal),brown_rho0.4,7,45,USA
+L2,countries (max-surprisal),brown_rho0.4,8,32,
+L2,country-sport cells,fisher,2,1721,USA Swimming ; CHN Table Tennis ; CHN Diving ; AUS Swimming ; JPN Judo ; KOR Archery ; HUN Canoe Sprint ; KEN Athletics ; ITA Fencing ; GER Equestrian Dressage ; GBR Cycling Track ; GER Canoe Sprint ; CHN Badminton ; USA Athletics ; CUB Boxing
+L2,country-sport cells,fisher,3,1424,USA Swimming ; CHN Table Tennis ; CHN Diving ; AUS Swimming ; JPN Judo ; KOR Archery ; HUN Canoe Sprint ; KEN Athletics ; GER Equestrian Dressage ; ITA Fencing
+L2,country-sport cells,fisher,4,1206,USA Swimming ; CHN Table Tennis ; CHN Diving ; KOR Archery ; JPN Judo ; AUS Swimming ; HUN Canoe Sprint
+L2,country-sport cells,fisher,5,1039,USA Swimming ; CHN Table Tennis ; CHN Diving ; KOR Archery ; AUS Swimming ; JPN Judo
+L2,country-sport cells,fisher,6,884,USA Swimming ; CHN Table Tennis ; CHN Diving ; KOR Archery ; AUS Swimming ; JPN Judo
+L2,country-sport cells,fisher,7,708,USA Swimming ; CHN Table Tennis
+L2,country-sport cells,fisher,8,459,
+L2,country-sport cells,bonferroni,2,1721,AUS Swimming ; USA Swimming ; CHN Table Tennis
+L2,country-sport cells,bonferroni,3,1424,
+L2,country-sport cells,bonferroni,4,1206,USA Swimming
+L2,country-sport cells,bonferroni,5,1039,USA Swimming
+L2,country-sport cells,bonferroni,6,884,
+L2,country-sport cells,bonferroni,7,708,USA Swimming
+L2,country-sport cells,bonferroni,8,459,
+L2,country-sport cells,brown_rho0.4,2,1721,USA Swimming ; CHN Table Tennis ; CHN Diving ; AUS Swimming ; JPN Judo ; KOR Archery
+L2,country-sport cells,brown_rho0.4,3,1424,USA Swimming ; CHN Table Tennis ; CHN Diving ; AUS Swimming ; JPN Judo ; KOR Archery
+L2,country-sport cells,brown_rho0.4,4,1206,USA Swimming ; CHN Table Tennis ; CHN Diving ; KOR Archery ; JPN Judo ; AUS Swimming
+L2,country-sport cells,brown_rho0.4,5,1039,USA Swimming ; CHN Table Tennis ; CHN Diving
+L2,country-sport cells,brown_rho0.4,6,884,USA Swimming ; CHN Table Tennis
+L2,country-sport cells,brown_rho0.4,7,708,USA Swimming ; CHN Table Tennis
+L2,country-sport cells,brown_rho0.4,8,459,
+L1cap,countries (max-surprisal),fisher,2,73,USA ; CHN ; AUS ; JPN ; KEN ; KOR ; HUN ; JAM ; ROU ; CUB ; ITA ; INA ; GBR ; FRA ; NZL ; SVK ; IRI ; GER ; IRL ; NED ; CAN ; TUR ; COL ; THA ; KGZ ; UZB ; AZE ; GEO ; KAZ ; SUI ; BRA ; RUS ; CZE ; TPE ; ETH ; EGY ; MEX
+L1cap,countries (max-surprisal),fisher,3,64,USA ; CHN ; AUS ; JPN ; KEN ; KOR ; HUN ; JAM ; CUB ; ITA ; ROU ; INA ; FRA ; NZL ; GBR ; IRI ; GER ; SVK ; NED ; IRL ; COL ; THA ; CAN ; TUR ; BRA ; RUS ; KGZ ; KAZ ; GEO ; UZB
+L1cap,countries (max-surprisal),fisher,4,57,USA ; CHN ; AUS ; JPN ; KEN ; KOR ; HUN ; JAM ; CUB ; ITA ; INA ; NZL ; FRA ; ROU ; IRI ; GER ; GBR ; NED ; SVK ; COL ; CAN
+L1cap,countries (max-surprisal),fisher,5,54,USA ; CHN ; AUS ; JPN ; KOR ; HUN ; KEN ; JAM ; CUB ; ITA ; NZL ; INA ; FRA ; GER ; NED
+L1cap,countries (max-surprisal),fisher,6,51,USA ; CHN ; AUS ; JPN ; HUN ; KOR ; KEN ; JAM ; CUB ; NZL
+L1cap,countries (max-surprisal),fisher,7,45,USA ; CHN ; JPN ; AUS ; HUN ; KOR ; KEN ; JAM
+L1cap,countries (max-surprisal),fisher,8,32,USA ; CHN ; AUS ; JPN ; HUN ; KOR
+L1cap,countries (max-surprisal),bonferroni,2,73,AUS ; CHN ; KEN ; ROU ; USA ; JPN ; KOR ; HUN ; GBR ; AZE ; INA ; SUI ; ITA ; JAM ; CUB ; SVK ; IRL ; GRE ; BEL
+L1cap,countries (max-surprisal),bonferroni,3,64,AUS ; CHN ; USA ; JPN ; KEN ; ROU ; KOR ; JAM ; ITA ; HUN ; CUB ; IRL ; SVK ; KGZ
+L1cap,countries (max-surprisal),bonferroni,4,57,AUS ; USA ; JPN ; CHN ; KEN ; KOR ; HUN ; ROU ; JAM ; ITA
+L1cap,countries (max-surprisal),bonferroni,5,54,USA ; AUS ; CHN ; JPN ; KEN ; KOR ; HUN ; ITA
+L1cap,countries (max-surprisal),bonferroni,6,51,USA ; CHN ; AUS ; JPN ; KOR
+L1cap,countries (max-surprisal),bonferroni,7,45,USA ; CHN ; JPN ; AUS ; HUN
+L1cap,countries (max-surprisal),bonferroni,8,32,USA ; CHN ; AUS ; JPN ; HUN ; KOR
+L1cap,countries (max-surprisal),brown_rho0.4,2,73,USA ; CHN ; AUS ; JPN ; KEN ; KOR ; HUN ; JAM ; ROU ; CUB ; ITA ; INA ; GBR ; FRA ; NZL ; IRL ; SVK ; KGZ ; IRI ; COL ; GER ; THA ; NED
+L1cap,countries (max-surprisal),brown_rho0.4,3,64,USA ; CHN ; AUS ; JPN ; KEN ; KOR ; HUN ; JAM ; CUB ; ITA ; ROU ; INA ; FRA ; NZL ; IRI ; KGZ ; SVK ; GBR ; IRL ; GER ; COL
+L1cap,countries (max-surprisal),brown_rho0.4,4,57,USA ; CHN ; AUS ; JPN ; KEN ; KOR ; HUN ; JAM ; CUB ; ITA ; INA ; NZL ; FRA ; ROU
+L1cap,countries (max-surprisal),brown_rho0.4,5,54,USA ; CHN ; AUS ; JPN ; KOR ; HUN ; KEN ; JAM ; CUB
+L1cap,countries (max-surprisal),brown_rho0.4,6,51,USA ; CHN ; AUS ; JPN ; HUN ; KOR ; KEN ; JAM
+L1cap,countries (max-surprisal),brown_rho0.4,7,45,USA ; CHN ; JPN ; AUS ; HUN ; KOR ; KEN ; JAM
+L1cap,countries (max-surprisal),brown_rho0.4,8,32,USA ; CHN ; AUS ; JPN ; HUN ; KOR
+L1cap,country-sport cells,fisher,2,1721,USA Swimming ; AUS Swimming ; CHN Diving ; USA Athletics ; JPN Judo ; CHN Table Tennis ; KOR Archery ; KEN Athletics ; HUN Canoe Sprint ; JAM Athletics ; ITA Fencing ; CUB Boxing ; CHN Badminton ; SVK Canoe Slalom ; GBR Cycling Track ; GER Canoe Sprint ; KAZ Boxing ; CHN Shooting ; INA Badminton ; IRI Wrestling ; FRA Fencing ; GER Equestrian Dressage ; FRA Judo ; ROU Artistic Gymnastics ; BRA Beach Volleyball ; THA Weightlifting ; RUS Artistic Gymnastics ; AZE Wrestling ; UZB Boxing
+L1cap,country-sport cells,fisher,3,1424,USA Swimming ; AUS Swimming ; CHN Diving ; USA Athletics ; JPN Judo ; CHN Table Tennis ; KOR Archery ; KEN Athletics ; HUN Canoe Sprint ; JAM Athletics ; ITA Fencing ; CUB Boxing ; CHN Badminton ; SVK Canoe Slalom ; GER Canoe Sprint ; KAZ Boxing ; CHN Shooting ; IRI Wrestling ; GBR Cycling Track ; GER Equestrian Dressage ; FRA Fencing ; INA Badminton ; BRA Beach Volleyball ; FRA Judo ; THA Weightlifting
+L1cap,country-sport cells,fisher,4,1206,USA Swimming ; AUS Swimming ; CHN Diving ; CHN Table Tennis ; USA Athletics ; JPN Judo ; KOR Archery ; KEN Athletics ; HUN Canoe Sprint ; JAM Athletics ; ITA Fencing ; CUB Boxing ; CHN Badminton ; GER Canoe Sprint ; KAZ Boxing ; SVK Canoe Slalom ; IRI Wrestling ; CHN Shooting
+L1cap,country-sport cells,fisher,5,1039,USA Swimming ; AUS Swimming ; CHN Diving ; CHN Table Tennis ; USA Athletics ; JPN Judo ; KOR Archery ; KEN Athletics ; HUN Canoe Sprint ; JAM Athletics ; CUB Boxing ; ITA Fencing
+L1cap,country-sport cells,fisher,6,884,USA Swimming ; AUS Swimming ; CHN Table Tennis ; CHN Diving ; KOR Archery ; USA Athletics ; JPN Judo ; HUN Canoe Sprint ; KEN Athletics ; JAM Athletics
+L1cap,country-sport cells,fisher,7,708,USA Swimming ; AUS Swimming ; CHN Table Tennis ; KOR Archery ; CHN Diving ; JPN Judo ; USA Athletics ; KEN Athletics
+L1cap,country-sport cells,fisher,8,459,USA Swimming
+L1cap,country-sport cells,bonferroni,2,1721,AUS Swimming ; CHN Diving ; CHN Table Tennis ; JPN Judo ; ROU Artistic Gymnastics ; KEN Athletics ; USA Swimming ; USA Athletics ; KOR Archery ; HUN Canoe Sprint
+L1cap,country-sport cells,bonferroni,3,1424,AUS Swimming ; CHN Diving ; JPN Judo ; USA Athletics ; USA Swimming ; KEN Athletics ; CHN Table Tennis
+L1cap,country-sport cells,bonferroni,4,1206,AUS Swimming ; USA Swimming ; USA Athletics ; JPN Judo ; CHN Diving ; CHN Table Tennis
+L1cap,country-sport cells,bonferroni,5,1039,USA Swimming ; AUS Swimming ; JPN Judo ; USA Athletics
+L1cap,country-sport cells,bonferroni,6,884,USA Swimming ; AUS Swimming ; USA Athletics
+L1cap,country-sport cells,bonferroni,7,708,USA Swimming
+L1cap,country-sport cells,bonferroni,8,459,USA Swimming
+L1cap,country-sport cells,brown_rho0.4,2,1721,USA Swimming ; AUS Swimming ; CHN Diving ; USA Athletics ; JPN Judo ; CHN Table Tennis ; KOR Archery ; KEN Athletics ; HUN Canoe Sprint ; JAM Athletics ; ITA Fencing ; CUB Boxing ; CHN Badminton ; SVK Canoe Slalom
+L1cap,country-sport cells,brown_rho0.4,3,1424,USA Swimming ; AUS Swimming ; CHN Diving ; USA Athletics ; JPN Judo ; CHN Table Tennis ; KOR Archery ; KEN Athletics ; HUN Canoe Sprint ; JAM Athletics ; ITA Fencing ; CUB Boxing
+L1cap,country-sport cells,brown_rho0.4,4,1206,USA Swimming ; AUS Swimming ; CHN Diving ; CHN Table Tennis ; USA Athletics ; JPN Judo ; KOR Archery ; KEN Athletics ; HUN Canoe Sprint ; JAM Athletics
+L1cap,country-sport cells,brown_rho0.4,5,1039,USA Swimming ; AUS Swimming ; CHN Diving ; CHN Table Tennis ; USA Athletics ; JPN Judo ; KOR Archery ; KEN Athletics ; HUN Canoe Sprint
+L1cap,country-sport cells,brown_rho0.4,6,884,USA Swimming ; AUS Swimming ; CHN Table Tennis ; CHN Diving ; KOR Archery ; USA Athletics ; JPN Judo ; HUN Canoe Sprint ; KEN Athletics
+L1cap,country-sport cells,brown_rho0.4,7,708,USA Swimming ; AUS Swimming ; CHN Table Tennis ; KOR Archery ; CHN Diving
+L1cap,country-sport cells,brown_rho0.4,8,459,USA Swimming
+L2cap,countries (max-surprisal),fisher,2,73,USA ; CHN ; JPN ; AUS ; KOR ; GBR ; GER ; HUN
+L2cap,countries (max-surprisal),fisher,3,64,USA ; CHN ; JPN ; KOR ; AUS
+L2cap,countries (max-surprisal),fisher,4,57,USA ; CHN ; JPN ; KOR ; AUS
+L2cap,countries (max-surprisal),fisher,5,54,USA ; CHN ; KOR ; JPN
+L2cap,countries (max-surprisal),fisher,6,51,USA ; CHN ; JPN ; KOR
+L2cap,countries (max-surprisal),fisher,7,45,USA ; CHN
+L2cap,countries (max-surprisal),fisher,8,32,
+L2cap,countries (max-surprisal),bonferroni,2,73,AUS ; USA ; CHN ; JPN
+L2cap,countries (max-surprisal),bonferroni,3,64,USA ; AUS ; CHN
+L2cap,countries (max-surprisal),bonferroni,4,57,USA
+L2cap,countries (max-surprisal),bonferroni,5,54,USA
+L2cap,countries (max-surprisal),bonferroni,6,51,USA
+L2cap,countries (max-surprisal),bonferroni,7,45,USA
+L2cap,countries (max-surprisal),bonferroni,8,32,
+L2cap,countries (max-surprisal),brown_rho0.4,2,73,USA ; CHN ; JPN ; AUS ; KOR
+L2cap,countries (max-surprisal),brown_rho0.4,3,64,USA ; CHN ; JPN ; KOR ; AUS
+L2cap,countries (max-surprisal),brown_rho0.4,4,57,USA ; CHN ; JPN ; KOR
+L2cap,countries (max-surprisal),brown_rho0.4,5,54,USA ; CHN
+L2cap,countries (max-surprisal),brown_rho0.4,6,51,USA ; CHN
+L2cap,countries (max-surprisal),brown_rho0.4,7,45,USA ; CHN
+L2cap,countries (max-surprisal),brown_rho0.4,8,32,
+L2cap,country-sport cells,fisher,2,1721,USA Swimming ; CHN Table Tennis ; AUS Swimming ; CHN Diving ; JPN Judo ; KOR Archery ; HUN Canoe Sprint ; ITA Fencing ; GER Equestrian Dressage ; KEN Athletics ; GBR Cycling Track ; GER Canoe Sprint ; CHN Badminton ; USA Athletics ; CUB Boxing
+L2cap,country-sport cells,fisher,3,1424,USA Swimming ; CHN Table Tennis ; CHN Diving ; AUS Swimming ; JPN Judo ; KOR Archery ; HUN Canoe Sprint ; KEN Athletics ; GER Equestrian Dressage ; ITA Fencing
+L2cap,country-sport cells,fisher,4,1206,USA Swimming ; CHN Table Tennis ; CHN Diving ; KOR Archery ; AUS Swimming ; JPN Judo ; HUN Canoe Sprint
+L2cap,country-sport cells,fisher,5,1039,USA Swimming ; CHN Table Tennis ; CHN Diving ; KOR Archery ; AUS Swimming ; JPN Judo
+L2cap,country-sport cells,fisher,6,884,USA Swimming ; CHN Table Tennis ; CHN Diving ; KOR Archery ; AUS Swimming ; JPN Judo
+L2cap,country-sport cells,fisher,7,708,USA Swimming ; CHN Table Tennis
+L2cap,country-sport cells,fisher,8,459,
+L2cap,country-sport cells,bonferroni,2,1721,AUS Swimming ; CHN Table Tennis ; USA Swimming
+L2cap,country-sport cells,bonferroni,3,1424,
+L2cap,country-sport cells,bonferroni,4,1206,USA Swimming
+L2cap,country-sport cells,bonferroni,5,1039,USA Swimming
+L2cap,country-sport cells,bonferroni,6,884,USA Swimming
+L2cap,country-sport cells,bonferroni,7,708,USA Swimming
+L2cap,country-sport cells,bonferroni,8,459,
+L2cap,country-sport cells,brown_rho0.4,2,1721,USA Swimming ; CHN Table Tennis ; AUS Swimming ; CHN Diving ; JPN Judo ; KOR Archery
+L2cap,country-sport cells,brown_rho0.4,3,1424,USA Swimming ; CHN Table Tennis ; CHN Diving ; AUS Swimming ; JPN Judo ; KOR Archery
+L2cap,country-sport cells,brown_rho0.4,4,1206,USA Swimming ; CHN Table Tennis ; CHN Diving ; KOR Archery ; AUS Swimming ; JPN Judo
+L2cap,country-sport cells,brown_rho0.4,5,1039,USA Swimming ; CHN Table Tennis ; CHN Diving
+L2cap,country-sport cells,brown_rho0.4,6,884,USA Swimming ; CHN Table Tennis
+L2cap,country-sport cells,brown_rho0.4,7,708,USA Swimming ; CHN Table Tennis
+L2cap,country-sport cells,brown_rho0.4,8,459,
+EV,countries (max-surprisal),fisher,2,73,USA ; CHN ; JPN ; AUS ; KOR ; GBR ; GER ; ITA ; HUN ; IRL ; FRA
+EV,countries (max-surprisal),fisher,3,64,USA ; CHN ; JPN ; KOR ; AUS ; GER ; GBR
+EV,countries (max-surprisal),fisher,4,57,USA ; CHN ; JPN ; KOR ; AUS ; GER
+EV,countries (max-surprisal),fisher,5,54,USA ; CHN ; JPN ; KOR ; AUS
+EV,countries (max-surprisal),fisher,6,51,USA ; CHN ; JPN ; KOR
+EV,countries (max-surprisal),fisher,7,45,USA ; CHN ; JPN
+EV,countries (max-surprisal),fisher,8,32,USA
+EV,countries (max-surprisal),bonferroni,2,73,AUS ; USA ; CHN ; JPN ; GBR ; ROU
+EV,countries (max-surprisal),bonferroni,3,64,AUS ; USA ; CHN ; JPN
+EV,countries (max-surprisal),bonferroni,4,57,USA ; JPN ; CHN
+EV,countries (max-surprisal),bonferroni,5,54,USA
+EV,countries (max-surprisal),bonferroni,6,51,USA
+EV,countries (max-surprisal),bonferroni,7,45,USA ; CHN
+EV,countries (max-surprisal),bonferroni,8,32,USA
+EV,countries (max-surprisal),brown_rho0.4,2,73,USA ; CHN ; JPN ; AUS ; KOR
+EV,countries (max-surprisal),brown_rho0.4,3,64,USA ; CHN ; JPN ; KOR ; AUS
+EV,countries (max-surprisal),brown_rho0.4,4,57,USA ; CHN ; JPN ; KOR
+EV,countries (max-surprisal),brown_rho0.4,5,54,USA ; CHN ; JPN ; KOR
+EV,countries (max-surprisal),brown_rho0.4,6,51,USA ; CHN ; JPN
+EV,countries (max-surprisal),brown_rho0.4,7,45,USA ; CHN ; JPN
+EV,countries (max-surprisal),brown_rho0.4,8,32,USA
+EV,country-sport cells,fisher,2,1721,USA Swimming ; CHN Table Tennis ; CHN Diving ; JPN Judo ; AUS Swimming ; KOR Archery ; KEN Athletics ; GBR Cycling Track ; GER Equestrian Dressage ; HUN Canoe Sprint ; ITA Fencing ; CUB Boxing ; GER Canoe Sprint ; CHN Badminton ; FRA Judo
+EV,country-sport cells,fisher,3,1424,USA Swimming ; CHN Table Tennis ; CHN Diving ; JPN Judo ; AUS Swimming ; KOR Archery ; KEN Athletics ; HUN Canoe Sprint ; GER Equestrian Dressage ; CUB Boxing ; GER Canoe Sprint ; ITA Fencing ; GBR Cycling Track
+EV,country-sport cells,fisher,4,1206,USA Swimming ; CHN Table Tennis ; CHN Diving ; JPN Judo ; KOR Archery ; AUS Swimming ; HUN Canoe Sprint ; KEN Athletics
+EV,country-sport cells,fisher,5,1039,USA Swimming ; CHN Table Tennis ; CHN Diving ; KOR Archery ; JPN Judo ; AUS Swimming
+EV,country-sport cells,fisher,6,884,USA Swimming ; CHN Table Tennis ; CHN Diving ; KOR Archery ; JPN Judo ; AUS Swimming
+EV,country-sport cells,fisher,7,708,USA Swimming ; CHN Table Tennis ; CHN Diving ; KOR Archery
+EV,country-sport cells,fisher,8,459,USA Swimming ; CHN Table Tennis
+EV,country-sport cells,bonferroni,2,1721,AUS Swimming ; CHN Table Tennis ; USA Swimming ; JPN Judo ; GBR Cycling Track ; CHN Diving
+EV,country-sport cells,bonferroni,3,1424,AUS Swimming ; CHN Table Tennis ; USA Swimming ; CHN Diving ; JPN Judo
+EV,country-sport cells,bonferroni,4,1206,CHN Table Tennis ; USA Swimming
+EV,country-sport cells,bonferroni,5,1039,USA Swimming ; CHN Diving ; CHN Table Tennis
+EV,country-sport cells,bonferroni,6,884,USA Swimming
+EV,country-sport cells,bonferroni,7,708,USA Swimming
+EV,country-sport cells,bonferroni,8,459,USA Swimming ; CHN Table Tennis
+EV,country-sport cells,brown_rho0.4,2,1721,USA Swimming ; CHN Table Tennis ; CHN Diving ; JPN Judo ; AUS Swimming ; KOR Archery
+EV,country-sport cells,brown_rho0.4,3,1424,USA Swimming ; CHN Table Tennis ; CHN Diving ; JPN Judo ; AUS Swimming ; KOR Archery
+EV,country-sport cells,brown_rho0.4,4,1206,USA Swimming ; CHN Table Tennis ; CHN Diving ; JPN Judo ; KOR Archery ; AUS Swimming
+EV,country-sport cells,brown_rho0.4,5,1039,USA Swimming ; CHN Table Tennis ; CHN Diving ; KOR Archery ; JPN Judo
+EV,country-sport cells,brown_rho0.4,6,884,USA Swimming ; CHN Table Tennis ; CHN Diving
+EV,country-sport cells,brown_rho0.4,7,708,USA Swimming ; CHN Table Tennis ; CHN Diving
+EV,country-sport cells,brown_rho0.4,8,459,USA Swimming ; CHN Table Tennis

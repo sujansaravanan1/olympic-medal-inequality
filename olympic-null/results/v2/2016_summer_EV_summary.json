@@ -1,0 +1,87 @@
+{
+  "year": 2016,
+  "layer": "EV",
+  "steps_per_chain": 200000000,
+  "chains": 4,
+  "events": 306,
+  "country_event_cells_entered": 6189,
+  "accept_rate": 0.0626,
+  "max_rhat": 1.00046,
+  "min_ess": 12134.4,
+  "discoveries_deviance_q<0.05": [
+    "CHN",
+    "GER",
+    "JPN",
+    "KEN",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "CHN",
+    "CUB",
+    "GBR",
+    "ITA",
+    "JPN",
+    "KEN",
+    "KOR",
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "CHN",
+      "sport": "Diving",
+      "obs": 10,
+      "null_mean": 3.3469,
+      "q_within_selected": 0.0034
+    },
+    {
+      "noc": "CHN",
+      "sport": "Table Tennis",
+      "obs": 6,
+      "null_mean": 1.1982,
+      "q_within_selected": 0.0034
+    },
+    {
+      "noc": "CUB",
+      "sport": "Boxing",
+      "obs": 6,
+      "null_mean": 1.5064,
+      "q_within_selected": 0.0404
+    },
+    {
+      "noc": "GBR",
+      "sport": "Cycling Track",
+      "obs": 11,
+      "null_mean": 3.7424,
+      "q_within_selected": 0.0026
+    },
+    {
+      "noc": "JPN",
+      "sport": "Judo",
+      "obs": 12,
+      "null_mean": 3.8244,
+      "q_within_selected": 0.0015
+    },
+    {
+      "noc": "KEN",
+      "sport": "Athletics",
+      "obs": 13,
+      "null_mean": 8.6936,
+      "q_within_selected": 0.0332
+    },
+    {
+      "noc": "KOR",
+      "sport": "Archery",
+      "obs": 5,
+      "null_mean": 0.8587,
+      "q_within_selected": 0.0168
+    },
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 33,
+      "null_mean": 14.612,
+      "q_within_selected": 0.0016
+    }
+  ],
+  "seconds": 287.0
+}

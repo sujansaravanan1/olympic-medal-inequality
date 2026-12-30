@@ -1,0 +1,28 @@
+{
+  "year": 2012,
+  "prev_year": 2008,
+  "cells_entered": 1451,
+  "cells_without_prev_entries": 214,
+  "medals_in_cells_without_prev_entries": 12,
+  "share_medals_in_new_cells": 0.0125,
+  "medal_cells_without_prev_entries": 11,
+  "max_rhat": 1.00005,
+  "min_ess": 81080.3,
+  "discoveries_deviance_q<0.05": [
+    "BLR",
+    "CHN",
+    "GER",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 30,
+      "null_mean": 10.45
+    }
+  ]
+}

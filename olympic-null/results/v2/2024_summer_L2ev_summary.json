@@ -1,0 +1,12 @@
+{
+  "year": 2024,
+  "zero_weight_cells": 0,
+  "max_rhat": 1.00007,
+  "min_ess": 78020.1,
+  "discoveries_deviance_q<0.05": [
+    "CHN",
+    "FRA"
+  ],
+  "discoveries_maxsurp_q<0.05": [],
+  "cells_hierarchical_q<0.05": []
+}

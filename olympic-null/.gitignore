@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+# raw data: the large results scrape is fetched by `make data`; the World Bank and country-code
+# files are committed so the covariates are pinned (upstream files change over time)
+data/raw/results.csv
+# superseded data and results kept only locally
+data/v2_dec04/
+data/v2_dec04_full/
+results/v2/dec04_2024/
+results/v2/logs/

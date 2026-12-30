@@ -1,0 +1,42 @@
+{
+  "year": 2004,
+  "layer": "L2cap",
+  "steps_per_chain": 200000000,
+  "chains": 4,
+  "cells_at_cap_observed": 46,
+  "cells_entered": 1274,
+  "accept_rate": 0.1699,
+  "max_rhat": 1.00006,
+  "min_ess": 113652.6,
+  "discoveries_deviance_q<0.05": [
+    "AUS",
+    "CHI",
+    "CHN",
+    "JPN",
+    "ROU",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "CHI",
+    "CHN",
+    "ROU",
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "ROU",
+      "sport": "Artistic Gymnastics",
+      "obs": 10,
+      "null_mean": 3.1887,
+      "q_within_selected": 0.0361
+    },
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 28,
+      "null_mean": 11.4722,
+      "q_within_selected": 0.0021
+    }
+  ],
+  "seconds": 277.7
+}

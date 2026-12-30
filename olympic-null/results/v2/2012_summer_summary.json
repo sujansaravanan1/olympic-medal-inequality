@@ -1,0 +1,382 @@
+{
+  "year": 2012,
+  "season": "Summer",
+  "nocs_entered": 205,
+  "nocs": 86,
+  "sports": 39,
+  "medals": 961,
+  "entry_units": 8122,
+  "structural_zero_share": 0.567,
+  "glm_dispersion": 1.72,
+  "layers": {
+    "L1_access": {
+      "accept_rate": 0.2327,
+      "feasible_proposal_rate": 0.3743,
+      "chains_from_observed": 2,
+      "chains_from_maxflow": 2,
+      "nocs_tested": 56,
+      "max_rhat": 1.00004,
+      "min_ess": 99843.8,
+      "total_rhat": 1.00001,
+      "burnin_rhat_curve": [
+        [
+          0.0,
+          1.001
+        ],
+        [
+          0.0005,
+          1.0009
+        ],
+        [
+          0.001,
+          1.0009
+        ],
+        [
+          0.002,
+          1.0008
+        ],
+        [
+          0.005,
+          1.0005
+        ],
+        [
+          0.01,
+          1.0004
+        ],
+        [
+          0.02,
+          1.0005
+        ],
+        [
+          0.05,
+          1.0001
+        ],
+        [
+          0.1,
+          0.9999
+        ],
+        [
+          0.2,
+          1.0003
+        ],
+        [
+          0.5,
+          1.0014
+        ]
+      ],
+      "discoveries_deviance_q<0.05": [
+        "AUS",
+        "AZE",
+        "BLR",
+        "BRA",
+        "CHN",
+        "DEN",
+        "ESP",
+        "ETH",
+        "FRA",
+        "GBR",
+        "GEO",
+        "GER",
+        "HUN",
+        "INA",
+        "IRI",
+        "IRL",
+        "ITA",
+        "JAM",
+        "JPN",
+        "KAZ",
+        "KEN",
+        "KOR",
+        "MEX",
+        "NED",
+        "NZL",
+        "PRK",
+        "ROU",
+        "RUS",
+        "SRB",
+        "SUI",
+        "SVK",
+        "SWE",
+        "USA"
+      ],
+      "discoveries_maxsurp_q<0.05": [
+        "AUS",
+        "AZE",
+        "CHN",
+        "GBR",
+        "GEO",
+        "HUN",
+        "INA",
+        "IRI",
+        "IRL",
+        "ITA",
+        "JAM",
+        "JPN",
+        "KEN",
+        "KOR",
+        "NZL",
+        "PRK",
+        "USA"
+      ],
+      "cells_hierarchical_q<0.05": [
+        {
+          "noc": "AUS",
+          "sport": "Swimming",
+          "obs": 10,
+          "null_mean": 2.75
+        },
+        {
+          "noc": "AZE",
+          "sport": "Wrestling",
+          "obs": 7,
+          "null_mean": 0.99
+        },
+        {
+          "noc": "CHN",
+          "sport": "Badminton",
+          "obs": 8,
+          "null_mean": 1.7
+        },
+        {
+          "noc": "CHN",
+          "sport": "Diving",
+          "obs": 10,
+          "null_mean": 3.08
+        },
+        {
+          "noc": "CHN",
+          "sport": "Table Tennis",
+          "obs": 6,
+          "null_mean": 1.24
+        },
+        {
+          "noc": "ETH",
+          "sport": "Athletics",
+          "obs": 8,
+          "null_mean": 4.71
+        },
+        {
+          "noc": "GBR",
+          "sport": "Cycling Track",
+          "obs": 9,
+          "null_mean": 2.41
+        },
+        {
+          "noc": "GBR",
+          "sport": "Rowing",
+          "obs": 9,
+          "null_mean": 2.79
+        },
+        {
+          "noc": "GEO",
+          "sport": "Wrestling",
+          "obs": 5,
+          "null_mean": 0.9
+        },
+        {
+          "noc": "HUN",
+          "sport": "Canoe Sprint",
+          "obs": 6,
+          "null_mean": 0.92
+        },
+        {
+          "noc": "INA",
+          "sport": "Weightlifting",
+          "obs": 3,
+          "null_mean": 0.35
+        },
+        {
+          "noc": "IRI",
+          "sport": "Weightlifting",
+          "obs": 5,
+          "null_mean": 0.91
+        },
+        {
+          "noc": "IRI",
+          "sport": "Wrestling",
+          "obs": 6,
+          "null_mean": 1.52
+        },
+        {
+          "noc": "IRL",
+          "sport": "Boxing",
+          "obs": 4,
+          "null_mean": 0.48
+        },
+        {
+          "noc": "ITA",
+          "sport": "Fencing",
+          "obs": 7,
+          "null_mean": 1.09
+        },
+        {
+          "noc": "JAM",
+          "sport": "Athletics",
+          "obs": 13,
+          "null_mean": 6.19
+        },
+        {
+          "noc": "JPN",
+          "sport": "Swimming",
+          "obs": 11,
+          "null_mean": 2.95
+        },
+        {
+          "noc": "KEN",
+          "sport": "Athletics",
+          "obs": 13,
+          "null_mean": 5.07
+        },
+        {
+          "noc": "KOR",
+          "sport": "Archery",
+          "obs": 4,
+          "null_mean": 0.48
+        },
+        {
+          "noc": "KOR",
+          "sport": "Fencing",
+          "obs": 6,
+          "null_mean": 1.35
+        },
+        {
+          "noc": "NZL",
+          "sport": "Rowing",
+          "obs": 5,
+          "null_mean": 0.85
+        },
+        {
+          "noc": "PRK",
+          "sport": "Weightlifting",
+          "obs": 5,
+          "null_mean": 0.7
+        },
+        {
+          "noc": "USA",
+          "sport": "Athletics",
+          "obs": 30,
+          "null_mean": 11.39
+        },
+        {
+          "noc": "USA",
+          "sport": "Swimming",
+          "obs": 30,
+          "null_mean": 7.91
+        }
+      ],
+      "settings": {
+        "n_chains": 4,
+        "burn": 2000000,
+        "steps": 200000000,
+        "thin": 5000,
+        "scramble": 5000000,
+        "seed": 2026,
+        "ks": [
+          2,
+          3,
+          4
+        ],
+        "kprobs": [
+          0.6,
+          0.25,
+          0.15
+        ],
+        "target": "hypergeometric"
+      }
+    },
+    "L2_delegation": {
+      "accept_rate": 0.1846,
+      "feasible_proposal_rate": 0.3692,
+      "chains_from_observed": 2,
+      "chains_from_maxflow": 2,
+      "nocs_tested": 56,
+      "max_rhat": 1.00006,
+      "min_ess": 79000.1,
+      "total_rhat": 1.00001,
+      "burnin_rhat_curve": [
+        [
+          0.0,
+          1.0012
+        ],
+        [
+          0.0005,
+          1.0011
+        ],
+        [
+          0.001,
+          1.0011
+        ],
+        [
+          0.002,
+          1.0009
+        ],
+        [
+          0.005,
+          1.0007
+        ],
+        [
+          0.01,
+          1.0007
+        ],
+        [
+          0.02,
+          1.0007
+        ],
+        [
+          0.05,
+          1.0009
+        ],
+        [
+          0.1,
+          1.0011
+        ],
+        [
+          0.2,
+          1.0005
+        ],
+        [
+          0.5,
+          1.0008
+        ]
+      ],
+      "discoveries_deviance_q<0.05": [
+        "BLR",
+        "CHN",
+        "GBR",
+        "GER",
+        "USA"
+      ],
+      "discoveries_maxsurp_q<0.05": [
+        "USA"
+      ],
+      "cells_hierarchical_q<0.05": [
+        {
+          "noc": "USA",
+          "sport": "Swimming",
+          "obs": 30,
+          "null_mean": 11.99
+        }
+      ],
+      "settings": {
+        "n_chains": 4,
+        "burn": 2000000,
+        "steps": 200000000,
+        "thin": 5000,
+        "scramble": 5000000,
+        "seed": 2026,
+        "ks": [
+          2,
+          3,
+          4
+        ],
+        "kprobs": [
+          0.6,
+          0.25,
+          0.15
+        ],
+        "target": "hypergeometric"
+      }
+    }
+  },
+  "seconds": 388.8
+}

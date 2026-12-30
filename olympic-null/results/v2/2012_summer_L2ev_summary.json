@@ -1,0 +1,22 @@
+{
+  "year": 2012,
+  "zero_weight_cells": 0,
+  "max_rhat": 1.00005,
+  "min_ess": 84048.5,
+  "discoveries_deviance_q<0.05": [
+    "CHN",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 30,
+      "null_mean": 11.6972,
+      "q_within_selected": 0.0066
+    }
+  ]
+}

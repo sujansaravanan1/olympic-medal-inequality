@@ -1,0 +1,15 @@
+{
+  "year": 2024,
+  "beta": 1.7445,
+  "beta_se": 0.0765,
+  "lr_vs_beta1": 114.43,
+  "max_rhat": 1.0001,
+  "min_ess": 52756.8,
+  "discoveries_deviance_q<0.05": [
+    "CHN",
+    "FRA",
+    "NED"
+  ],
+  "discoveries_maxsurp_q<0.05": [],
+  "cells_hierarchical_q<0.05": []
+}

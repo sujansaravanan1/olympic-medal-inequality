@@ -1,0 +1,55 @@
+{
+  "year": 2024,
+  "layer": "EV",
+  "steps_per_chain": 200000000,
+  "chains": 4,
+  "events": 329,
+  "country_event_cells_entered": 6050,
+  "accept_rate": 0.0601,
+  "max_rhat": 1.00081,
+  "min_ess": 8104.1,
+  "discoveries_deviance_q<0.05": [
+    "CHN",
+    "FRA",
+    "JPN",
+    "NED",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "BEL",
+    "CHN",
+    "KOR",
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "CHN",
+      "sport": "Diving",
+      "obs": 11,
+      "null_mean": 3.7653,
+      "q_within_selected": 0.0049
+    },
+    {
+      "noc": "CHN",
+      "sport": "Table Tennis",
+      "obs": 6,
+      "null_mean": 1.5437,
+      "q_within_selected": 0.0322
+    },
+    {
+      "noc": "JPN",
+      "sport": "Wrestling",
+      "obs": 11,
+      "null_mean": 4.1968,
+      "q_within_selected": 0.0148
+    },
+    {
+      "noc": "KOR",
+      "sport": "Archery",
+      "obs": 7,
+      "null_mean": 1.5543,
+      "q_within_selected": 0.0027
+    }
+  ],
+  "seconds": 264.1
+}

@@ -1,0 +1,81 @@
+{
+  "year": 2004,
+  "layer": "EV",
+  "steps_per_chain": 200000000,
+  "chains": 4,
+  "events": 301,
+  "country_event_cells_entered": 5856,
+  "accept_rate": 0.0783,
+  "max_rhat": 1.00035,
+  "min_ess": 13539.9,
+  "discoveries_deviance_q<0.05": [
+    "AUS",
+    "CHI",
+    "CHN",
+    "GER",
+    "JPN",
+    "KOR",
+    "ROU",
+    "RUS",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "CHI",
+    "CHN",
+    "ITA",
+    "ROU",
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "CHI",
+      "sport": "Tennis",
+      "obs": 3,
+      "null_mean": 0.2575,
+      "q_within_selected": 0.0102
+    },
+    {
+      "noc": "CHN",
+      "sport": "Diving",
+      "obs": 9,
+      "null_mean": 3.3139,
+      "q_within_selected": 0.0206
+    },
+    {
+      "noc": "CHN",
+      "sport": "Table Tennis",
+      "obs": 6,
+      "null_mean": 1.3126,
+      "q_within_selected": 0.0206
+    },
+    {
+      "noc": "ITA",
+      "sport": "Fencing",
+      "obs": 7,
+      "null_mean": 1.8409,
+      "q_within_selected": 0.0424
+    },
+    {
+      "noc": "JPN",
+      "sport": "Judo",
+      "obs": 10,
+      "null_mean": 3.6662,
+      "q_within_selected": 0.0376
+    },
+    {
+      "noc": "ROU",
+      "sport": "Artistic Gymnastics",
+      "obs": 10,
+      "null_mean": 3.2618,
+      "q_within_selected": 0.0103
+    },
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 28,
+      "null_mean": 11.6851,
+      "q_within_selected": 0.0013
+    }
+  ],
+  "seconds": 228.3
+}

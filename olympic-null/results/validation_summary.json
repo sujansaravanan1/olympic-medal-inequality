@@ -1,0 +1,108 @@
+{
+  "calibration": {
+    "replicates": 120,
+    "country_tests": 7680,
+    "fpr_at_0.05": 0.0452,
+    "fpr_maxsurp_at_0.05": 0.0418,
+    "P(any BH discovery, maxsurp)": 0.0667,
+    "ks_uniform_pvalue_nocs_16plus_medals": 0.1351,
+    "fpr_at_0.01": 0.0096,
+    "ks_uniform_pvalue": 0.0,
+    "P(any BH discovery at q<0.05)": 0.0667
+  },
+  "power": [
+    {
+      "theta": 1.0,
+      "power_bh": 0.0,
+      "power_raw": 0.0,
+      "power_maxsurp_bh": 0.0,
+      "power_cell_global_bh": 0.0,
+      "power_cell_hierarchical": 0.0,
+      "mean_planted": 1.333,
+      "mean_null": 1.388,
+      "false_disc_per_rep": 0.042
+    },
+    {
+      "theta": 2.0,
+      "power_bh": 0.0,
+      "power_raw": 0.125,
+      "power_maxsurp_bh": 0.0,
+      "power_cell_global_bh": 0.0,
+      "power_cell_hierarchical": 0.0,
+      "mean_planted": 1.625,
+      "mean_null": 0.805,
+      "false_disc_per_rep": 0.042
+    },
+    {
+      "theta": 4.0,
+      "power_bh": 0.0,
+      "power_raw": 0.167,
+      "power_maxsurp_bh": 0.0,
+      "power_cell_global_bh": 0.0,
+      "power_cell_hierarchical": 0.0,
+      "mean_planted": 2.167,
+      "mean_null": 0.804,
+      "false_disc_per_rep": 0.167
+    },
+    {
+      "theta": 8.0,
+      "power_bh": 0.042,
+      "power_raw": 0.25,
+      "power_maxsurp_bh": 0.167,
+      "power_cell_global_bh": 0.0,
+      "power_cell_hierarchical": 0.042,
+      "mean_planted": 4.625,
+      "mean_null": 0.848,
+      "false_disc_per_rep": 0.0
+    },
+    {
+      "theta": 16.0,
+      "power_bh": 0.292,
+      "power_raw": 0.667,
+      "power_maxsurp_bh": 0.583,
+      "power_cell_global_bh": 0.042,
+      "power_cell_hierarchical": 0.292,
+      "mean_planted": 5.833,
+      "mean_null": 0.839,
+      "false_disc_per_rep": 0.167
+    },
+    {
+      "theta": 32.0,
+      "power_bh": 0.667,
+      "power_raw": 0.875,
+      "power_maxsurp_bh": 0.75,
+      "power_cell_global_bh": 0.042,
+      "power_cell_hierarchical": 0.5,
+      "mean_planted": 9.542,
+      "mean_null": 1.179,
+      "false_disc_per_rep": 0.083
+    }
+  ],
+  "sensitivity": {
+    "spearman_min": 0.9993,
+    "max_abs_p_diff": 0.0275,
+    "discoveries_q<0.05_by_config": {
+      "k=2,3": [
+        "AUS",
+        "CHN",
+        "JPN",
+        "SUI",
+        "USA"
+      ],
+      "k=2,3,4": [
+        "AUS",
+        "CHN",
+        "JPN",
+        "SUI",
+        "USA"
+      ],
+      "k=2..5 flat": [
+        "AUS",
+        "CHN",
+        "JPN",
+        "SUI",
+        "USA"
+      ]
+    }
+  }
+}

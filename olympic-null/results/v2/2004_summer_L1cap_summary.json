@@ -1,0 +1,167 @@
+{
+  "year": 2004,
+  "layer": "L1cap",
+  "steps_per_chain": 200000000,
+  "chains": 4,
+  "cells_at_cap_observed": 46,
+  "cells_entered": 1274,
+  "accept_rate": 0.1875,
+  "max_rhat": 1.00007,
+  "min_ess": 89952.8,
+  "discoveries_deviance_q<0.05": [
+    "AUS",
+    "BRA",
+    "CHI",
+    "CHN",
+    "CUB",
+    "ESP",
+    "FRA",
+    "GBR",
+    "GER",
+    "HUN",
+    "INA",
+    "IRI",
+    "JPN",
+    "KEN",
+    "KOR",
+    "NED",
+    "NZL",
+    "ROU",
+    "RUS",
+    "SUI",
+    "SVK",
+    "THA",
+    "TPE",
+    "TUR",
+    "USA",
+    "UZB"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "AUS",
+    "CHI",
+    "CHN",
+    "CUB",
+    "EGY",
+    "FRA",
+    "HUN",
+    "INA",
+    "ITA",
+    "JPN",
+    "KEN",
+    "KOR",
+    "NZL",
+    "ROU",
+    "SVK",
+    "TPE",
+    "TUR",
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "AUS",
+      "sport": "Cycling Track",
+      "obs": 9,
+      "null_mean": 2.3382,
+      "q_within_selected": 0.0068
+    },
+    {
+      "noc": "AUS",
+      "sport": "Swimming",
+      "obs": 15,
+      "null_mean": 4.3229,
+      "q_within_selected": 0.001
+    },
+    {
+      "noc": "CHI",
+      "sport": "Tennis",
+      "obs": 3,
+      "null_mean": 0.0822,
+      "q_within_selected": 0.0005
+    },
+    {
+      "noc": "CHN",
+      "sport": "Diving",
+      "obs": 9,
+      "null_mean": 2.2263,
+      "q_within_selected": 0.0043
+    },
+    {
+      "noc": "CHN",
+      "sport": "Table Tennis",
+      "obs": 6,
+      "null_mean": 0.9789,
+      "q_within_selected": 0.0043
+    },
+    {
+      "noc": "CUB",
+      "sport": "Boxing",
+      "obs": 8,
+      "null_mean": 1.9036,
+      "q_within_selected": 0.0087
+    },
+    {
+      "noc": "HUN",
+      "sport": "Canoe Sprint",
+      "obs": 6,
+      "null_mean": 0.8768,
+      "q_within_selected": 0.0053
+    },
+    {
+      "noc": "INA",
+      "sport": "Badminton",
+      "obs": 3,
+      "null_mean": 0.1789,
+      "q_within_selected": 0.0069
+    },
+    {
+      "noc": "ITA",
+      "sport": "Fencing",
+      "obs": 7,
+      "null_mean": 1.2024,
+      "q_within_selected": 0.0078
+    },
+    {
+      "noc": "JPN",
+      "sport": "Judo",
+      "obs": 10,
+      "null_mean": 2.2363,
+      "q_within_selected": 0.0008
+    },
+    {
+      "noc": "ROU",
+      "sport": "Artistic Gymnastics",
+      "obs": 10,
+      "null_mean": 1.2963,
+      "q_within_selected": 0.0002
+    },
+    {
+      "noc": "SVK",
+      "sport": "Canoe Slalom",
+      "obs": 3,
+      "null_mean": 0.2175,
+      "q_within_selected": 0.021
+    },
+    {
+      "noc": "TUR",
+      "sport": "Weightlifting",
+      "obs": 5,
+      "null_mean": 1.1003,
+      "q_within_selected": 0.0427
+    },
+    {
+      "noc": "USA",
+      "sport": "Athletics",
+      "obs": 25,
+      "null_mean": 11.3522,
+      "q_within_selected": 0.0021
+    },
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 28,
+      "null_mean": 9.0744,
+      "q_within_selected": 0.0005
+    }
+  ],
+  "seconds": 292.3
+}

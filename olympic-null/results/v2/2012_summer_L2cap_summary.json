@@ -1,0 +1,31 @@
+{
+  "year": 2012,
+  "layer": "L2cap",
+  "steps_per_chain": 200000000,
+  "chains": 4,
+  "cells_at_cap_observed": 34,
+  "cells_entered": 1451,
+  "accept_rate": 0.1745,
+  "max_rhat": 1.00006,
+  "min_ess": 105106.3,
+  "discoveries_deviance_q<0.05": [
+    "BLR",
+    "CHN",
+    "GBR",
+    "GER",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 30,
+      "null_mean": 12.1904,
+      "q_within_selected": 0.0027
+    }
+  ],
+  "seconds": 331.4
+}

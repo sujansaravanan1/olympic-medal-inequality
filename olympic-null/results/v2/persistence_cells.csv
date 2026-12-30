@@ -1,0 +1,13 @@
+persist_id,sport,1996,2000,2004,2008,2012,2016,2020,games_flagged
+USA,Swimming,26.0,33.0,28.0,31.0,30.0,33.0,30.0,7
+CHN,Table Tennis,8.0,8.0,,8.0,,,7.0,4
+AUS,Swimming,,18.0,,20.0,,,20.0,3
+CHN,Diving,,10.0,,11.0,,,12.0,3
+JPN,Judo,8.0,8.0,,,,,12.0,3
+CHI,Tennis,,,3.0,,,,,1
+CHN,Artistic Gymnastics,,,,14.0,,,,1
+GBR,Cycling Track,,,,12.0,,,,1
+IRL,Swimming,4.0,,,,,,,1
+KEN,Athletics,,,,16.0,,,,1
+ROU,Artistic Gymnastics,10.0,,,,,,,1
+RUS,Artistic Gymnastics,,15.0,,,,,,1

@@ -1,0 +1,148 @@
+{
+  "diagnostics": [
+    {
+      "layer": "L1cap",
+      "year": 1996,
+      "max_rhat": 1.00004,
+      "min_ess": 128896.2
+    },
+    {
+      "layer": "L1cap",
+      "year": 2000,
+      "max_rhat": 1.00005,
+      "min_ess": 84937.0
+    },
+    {
+      "layer": "L1cap",
+      "year": 2004,
+      "max_rhat": 1.00007,
+      "min_ess": 89952.8
+    },
+    {
+      "layer": "L1cap",
+      "year": 2008,
+      "max_rhat": 1.00008,
+      "min_ess": 61985.9
+    },
+    {
+      "layer": "L1cap",
+      "year": 2012,
+      "max_rhat": 1.00007,
+      "min_ess": 68558.8
+    },
+    {
+      "layer": "L1cap",
+      "year": 2016,
+      "max_rhat": 1.00007,
+      "min_ess": 68712.4
+    },
+    {
+      "layer": "L1cap",
+      "year": 2020,
+      "max_rhat": 1.00007,
+      "min_ess": 62492.7
+    },
+    {
+      "layer": "L1cap",
+      "year": 2024,
+      "max_rhat": 1.00006,
+      "min_ess": 47525.3
+    },
+    {
+      "layer": "L2cap",
+      "year": 1996,
+      "max_rhat": 1.00007,
+      "min_ess": 112251.2
+    },
+    {
+      "layer": "L2cap",
+      "year": 2000,
+      "max_rhat": 1.00006,
+      "min_ess": 92813.0
+    },
+    {
+      "layer": "L2cap",
+      "year": 2004,
+      "max_rhat": 1.00006,
+      "min_ess": 113652.6
+    },
+    {
+      "layer": "L2cap",
+      "year": 2008,
+      "max_rhat": 1.00006,
+      "min_ess": 89027.5
+    },
+    {
+      "layer": "L2cap",
+      "year": 2012,
+      "max_rhat": 1.00006,
+      "min_ess": 105106.3
+    },
+    {
+      "layer": "L2cap",
+      "year": 2016,
+      "max_rhat": 1.00009,
+      "min_ess": 97033.0
+    },
+    {
+      "layer": "L2cap",
+      "year": 2020,
+      "max_rhat": 1.00006,
+      "min_ess": 65211.4
+    },
+    {
+      "layer": "L2cap",
+      "year": 2024,
+      "max_rhat": 1.00005,
+      "min_ess": 81933.8
+    },
+    {
+      "layer": "EV",
+      "year": 1996,
+      "max_rhat": 1.00028,
+      "min_ess": 22563.6
+    },
+    {
+      "layer": "EV",
+      "year": 2000,
+      "max_rhat": 1.00026,
+      "min_ess": 18687.9
+    },
+    {
+      "layer": "EV",
+      "year": 2004,
+      "max_rhat": 1.00035,
+      "min_ess": 13539.9
+    },
+    {
+      "layer": "EV",
+      "year": 2008,
+      "max_rhat": 1.00034,
+      "min_ess": 13576.0
+    },
+    {
+      "layer": "EV",
+      "year": 2012,
+      "max_rhat": 1.00041,
+      "min_ess": 11934.2
+    },
+    {
+      "layer": "EV",
+      "year": 2016,
+      "max_rhat": 1.00046,
+      "min_ess": 12134.4
+    },
+    {
+      "layer": "EV",
+      "year": 2020,
+      "max_rhat": 1.00049,
+      "min_ess": 8712.9
+    },
+    {
+      "layer": "EV",
+      "year": 2024,
+      "max_rhat": 1.00081,
+      "min_ess": 8104.1
+    }
+  ]
+}

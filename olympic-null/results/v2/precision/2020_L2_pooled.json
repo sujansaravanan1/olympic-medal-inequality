@@ -1,0 +1,177 @@
+{
+  "per_replicate": [
+    {
+      "rep": "0",
+      "JPN Judo": {
+        "p_hi": 3.749988281286621e-05,
+        "q_within": 0.0238874253517957
+      },
+      "CHN Table Tennis": {
+        "p_hi": 0.0001968743847675,
+        "q_within": 0.0537467070415405
+      },
+      "CHN Diving": {
+        "p_hi": 5.6249824219299314e-05,
+        "q_within": 0.0307124040237374
+      },
+      "CHN": {
+        "q_dev": 0.0010156218261817,
+        "q_maxsurp": 0.0321952118899628
+      },
+      "JPN": {
+        "q_dev": 0.0024374923828363,
+        "q_maxsurp": 0.0126614187663996
+      }
+    },
+    {
+      "rep": "1",
+      "JPN Judo": {
+        "p_hi": 2.499992187524414e-05,
+        "q_within": 0.0159249502345305
+      },
+      "CHN Table Tennis": {
+        "p_hi": 0.000162499492189,
+        "q_within": 0.0443623613676207
+      },
+      "CHN Diving": {
+        "p_hi": 6.249980468811035e-05,
+        "q_within": 0.0341248933597082
+      },
+      "CHN": {
+        "q_dev": 0.0002031243652363,
+        "q_maxsurp": 0.0305702169680719
+      },
+      "JPN": {
+        "q_dev": 0.0022343680175999,
+        "q_maxsurp": 0.0135416243490905
+      }
+    },
+    {
+      "rep": "2",
+      "JPN Judo": {
+        "p_hi": 4.374986328167725e-05,
+        "q_within": 0.0278686629104284
+      },
+      "CHN Table Tennis": {
+        "p_hi": 0.0001999993750019,
+        "q_within": 0.0545998293755332
+      },
+      "CHN Diving": {
+        "p_hi": 6.249980468811035e-05,
+        "q_within": 0.0341248933597082
+      },
+      "CHN": {
+        "q_dev": 0.0002031243652363,
+        "q_maxsurp": 0.0308749035159265
+      },
+      "JPN": {
+        "q_dev": 0.0032499898437817,
+        "q_maxsurp": 0.0150989111492359
+      }
+    },
+    {
+      "rep": "3",
+      "JPN Judo": {
+        "p_hi": 4.687485351608276e-05,
+        "q_within": 0.0298592816897447
+      },
+      "CHN Table Tennis": {
+        "p_hi": 0.0001718744628923,
+        "q_within": 0.0469217283695988
+      },
+      "CHN Diving": {
+        "p_hi": 4.062487304727173e-05,
+        "q_within": 0.0221811806838103
+      },
+      "CHN": {
+        "q_dev": 0.0004062487304727,
+        "q_maxsurp": 0.0318905253421083
+      },
+      "JPN": {
+        "q_dev": 0.0016249949218908,
+        "q_maxsurp": 0.0132707918621087
+      }
+    }
+  ],
+  "pooled": {
+    "replicates": 4,
+    "draws_total": 1280000,
+    "selected_nocs": [
+      "AUS",
+      "CHN",
+      "JPN",
+      "SUI",
+      "USA"
+    ],
+    "cells_q<0.05": [
+      {
+        "noc": "AUS",
+        "sport": "Swimming",
+        "obs": 20,
+        "p_hi": 2e-06,
+        "q_within_selected": 0.000873
+      },
+      {
+        "noc": "CHN",
+        "sport": "Diving",
+        "obs": 12,
+        "p_hi": 5.3e-05,
+        "q_within_selected": 0.029006
+      },
+      {
+        "noc": "CHN",
+        "sport": "Table Tennis",
+        "obs": 7,
+        "p_hi": 0.00018,
+        "q_within_selected": 0.049268
+      },
+      {
+        "noc": "JPN",
+        "sport": "Judo",
+        "obs": 12,
+        "p_hi": 3.6e-05,
+        "q_within_selected": 0.022892
+      },
+      {
+        "noc": "USA",
+        "sport": "Swimming",
+        "obs": 30,
+        "p_hi": 1e-06,
+        "q_within_selected": 0.000477
+      }
+    ],
+    "JPN Judo": {
+      "p_hi_pooled": 3.593747192385006e-05,
+      "p_hi_between_rep_sd": 9.6740195712965e-06,
+      "q_within_pooled": 0.022892169615492487,
+      "q_within_by_rep": [
+        0.0239,
+        0.0159,
+        0.0279,
+        0.0299
+      ]
+    },
+    "CHN Table Tennis": {
+      "p_hi_pooled": 0.00018046860900885144,
+      "p_hi_between_rep_sd": 1.8487691548154185e-05,
+      "q_within_pooled": 0.04926793025941644,
+      "q_within_by_rep": [
+        0.0537,
+        0.0444,
+        0.0546,
+        0.0469
+      ]
+    },
+    "CHN Diving": {
+      "p_hi_pooled": 5.312495849612617e-05,
+      "p_hi_between_rep_sd": 1.0325086276604869e-05,
+      "q_within_pooled": 0.029006227338884888,
+      "q_within_by_rep": [
+        0.0307,
+        0.0341,
+        0.0341,
+        0.0222
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "year": 2024,
+  "layer": "L2cap",
+  "steps_per_chain": 200000000,
+  "chains": 4,
+  "cells_at_cap_observed": 45,
+  "cells_entered": 1616,
+  "accept_rate": 0.1434,
+  "max_rhat": 1.00005,
+  "min_ess": 81933.8,
+  "discoveries_deviance_q<0.05": [
+    "CHN",
+    "FRA",
+    "JPN",
+    "NED"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "BEL",
+    "CHN",
+    "KOR"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "KOR",
+      "sport": "Archery",
+      "obs": 7,
+      "null_mean": 1.3868,
+      "q_within_selected": 0.0379
+    }
+  ],
+  "seconds": 299.1
+}

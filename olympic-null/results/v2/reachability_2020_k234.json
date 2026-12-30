@@ -1,0 +1,199 @@
+{
+  "year": 2020,
+  "ks": [
+    2,
+    3,
+    4
+  ],
+  "mover": "cycles",
+  "L1_access": {
+    "accept_rate": 0.2447,
+    "max_rhat_all_chains": 1.0009,
+    "max_rhat_groupA": 1.0012,
+    "max_rhat_groupB": 1.0011,
+    "total_deviance_rhat": 1.0001,
+    "max_abs_p_diff_deviance": 0.0081,
+    "max_abs_p_diff_maxsurp": 0.0086,
+    "worst_nocs": [
+      "BEL",
+      "IND",
+      "DOM"
+    ],
+    "discoveries_A": [
+      "ARG",
+      "AUS",
+      "CHN",
+      "CRO",
+      "FRA",
+      "GBR",
+      "GEO",
+      "GER",
+      "HUN",
+      "INA",
+      "JAM",
+      "JPN",
+      "KEN",
+      "KOR",
+      "NED",
+      "NZL",
+      "PHI",
+      "POL",
+      "ROC",
+      "ROU",
+      "SLO",
+      "SRB",
+      "SUI",
+      "SWE",
+      "TUR",
+      "USA"
+    ],
+    "discoveries_B": [
+      "ARG",
+      "AUS",
+      "CHN",
+      "CRO",
+      "FRA",
+      "GBR",
+      "GEO",
+      "GER",
+      "HUN",
+      "INA",
+      "JAM",
+      "JPN",
+      "KEN",
+      "KOR",
+      "NED",
+      "NZL",
+      "PHI",
+      "POL",
+      "ROC",
+      "ROU",
+      "SLO",
+      "SRB",
+      "SUI",
+      "SWE",
+      "TUR",
+      "USA"
+    ],
+    "burnin_rhat_curve": [
+      [
+        0.0,
+        1.0004
+      ],
+      [
+        0.0005,
+        1.0004
+      ],
+      [
+        0.001,
+        1.0004
+      ],
+      [
+        0.002,
+        1.0004
+      ],
+      [
+        0.005,
+        1.0005
+      ],
+      [
+        0.01,
+        1.0005
+      ],
+      [
+        0.02,
+        1.0005
+      ],
+      [
+        0.05,
+        1.0005
+      ],
+      [
+        0.1,
+        1.0005
+      ],
+      [
+        0.2,
+        1.001
+      ],
+      [
+        0.5,
+        1.0017
+      ]
+    ]
+  },
+  "L2_delegation": {
+    "accept_rate": 0.1964,
+    "max_rhat_all_chains": 1.0019,
+    "max_rhat_groupA": 1.0023,
+    "max_rhat_groupB": 1.0017,
+    "total_deviance_rhat": 1.0003,
+    "max_abs_p_diff_deviance": 0.0118,
+    "max_abs_p_diff_maxsurp": 0.0171,
+    "worst_nocs": [
+      "ROU",
+      "ETH",
+      "INA"
+    ],
+    "discoveries_A": [
+      "AUS",
+      "CHN",
+      "JPN",
+      "SUI",
+      "USA"
+    ],
+    "discoveries_B": [
+      "AUS",
+      "CHN",
+      "JPN",
+      "SUI",
+      "USA"
+    ],
+    "burnin_rhat_curve": [
+      [
+        0.0,
+        1.0004
+      ],
+      [
+        0.0005,
+        1.0004
+      ],
+      [
+        0.001,
+        1.0004
+      ],
+      [
+        0.002,
+        1.0003
+      ],
+      [
+        0.005,
+        1.0003
+      ],
+      [
+        0.01,
+        1.0004
+      ],
+      [
+        0.02,
+        1.0004
+      ],
+      [
+        0.05,
+        1.0004
+      ],
+      [
+        0.1,
+        1.0004
+      ],
+      [
+        0.2,
+        1.0007
+      ],
+      [
+        0.5,
+        1.0007
+      ]
+    ]
+  }
+}

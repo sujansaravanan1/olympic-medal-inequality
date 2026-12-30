@@ -1,0 +1,40 @@
+{
+  "year": 2020,
+  "zero_weight_cells": 0,
+  "max_rhat": 1.00006,
+  "min_ess": 62997.8,
+  "discoveries_deviance_q<0.05": [
+    "CHN",
+    "JPN",
+    "SUI",
+    "USA"
+  ],
+  "discoveries_maxsurp_q<0.05": [
+    "AUS",
+    "JPN",
+    "USA"
+  ],
+  "cells_hierarchical_q<0.05": [
+    {
+      "noc": "AUS",
+      "sport": "Swimming",
+      "obs": 20,
+      "null_mean": 6.5014,
+      "q_within_selected": 0.0035
+    },
+    {
+      "noc": "JPN",
+      "sport": "Judo",
+      "obs": 12,
+      "null_mean": 3.374,
+      "q_within_selected": 0.0478
+    },
+    {
+      "noc": "USA",
+      "sport": "Swimming",
+      "obs": 30,
+      "null_mean": 11.8186,
+      "q_within_selected": 0.0038
+    }
+  ]
+}
